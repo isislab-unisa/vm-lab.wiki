@@ -142,7 +142,7 @@ def get_data_from_db(parameter1, parameter2):
 
 
 interactive_data_table(
-    data=lambda: get_data_from_db("My param1", "My param2"),
+    data=get_data_from_db("My param1", "My param2"),
     refresh_data_callback=lambda: get_data_from_db("My param1", "My param2"),
     # ...
 )
