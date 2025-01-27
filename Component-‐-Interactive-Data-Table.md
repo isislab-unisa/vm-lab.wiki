@@ -12,7 +12,7 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
 - **data** (*any*, a list of dictionaries): The data to display in the table. Each dictionary inside this list should have:
    - the data of the entry
    - **buttons_disabled** (*dict*, optional): Used to tell what button (defined in the `button_settings`) is disabled for this entry in `data`.
-- **refresh_data_callback** (*Callable*, default=`None`): Recommended to use when pulling data from a database, more [below](#Notes). Enables the "Refresh Data" button if not `None`. A function to call when the Refresh button in the filters is pressed. It *MUST* return the same kind of list of dictionaries (like `data`). 
+- **refresh_data_callback** (*Callable*, default=`None`): Recommended using when pulling data from a database, more [below](#Notes). Enables the "Refresh Data" button if not `None`. A function to call when the Refresh button in the filters is pressed. It *MUST* return the same kind of list of dictionaries (like `data`). 
 - **column_settings** (*any*, a dictionary): It defines how should the columns be. Each key inside the dictionary represents the column type, while its value (another dictionary) represents the various settings for that column:
    - **column_width** (*int*): The width of the column.
    - **data_name** (*str*): The name of the field in the `data` input dictionary.
@@ -23,11 +23,18 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
    - **show_only_icon** (*bool*, default=`False`): Whether to show only the icon (if provided).
    - **help** (*str*, default=`None`): The tooltip shown when the mouse hovers on this button. If left at `None`, the tooltip is not rendered.
 - **title** (*str*, default=`"Table"`): The title to display above the table.
-- **clear_filters_button** (*bool*, default=`True`): Whether to display the "Clear Filters" button in the filters menu.
+- **clear_filters_button** (*bool*, default=`True`): Whether to display the "Clear Filters" button in the filters' menu.
 
 
 ### Output
 This function does not return an output, but it renders a component.
+
+## Notes
+### Usage with a Database 
+> [!IMPORTANT]
+> It is recommended to create this function to make the application more efficient. 
+> 
+> Without this, each time the user writes a filter, the table makes a new request to the database.
 
 ## Usage Example
 Practical example on how to use the code.
@@ -41,9 +48,6 @@ Practical example on how to use the code.
 ```python
 # Example 2
 ```
-
-## Notes
-Any additional notes or details about the component, such as limitations, warnings, or suggestions for optimal use.
 
 ## Useful Links
 - [Link1](https://example.com)
