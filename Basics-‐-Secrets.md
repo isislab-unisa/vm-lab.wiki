@@ -4,7 +4,7 @@ The file `.streamlit/secrets.toml` is used in the project as a way to keep impor
 - other settings
 
 > [!CAUTION]
-> It is mandatory to create and edit this file. 
+> **It is mandatory to create and edit this file**. 
 >
 > It is included in the `.gitignore` file because it contains sensitive informations.
 
