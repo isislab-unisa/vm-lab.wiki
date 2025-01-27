@@ -121,11 +121,16 @@ interactive_data_table(
 <img src="https://github.com/user-attachments/assets/dd3e974b-e64a-4fc3-adca-d8d501fb2272" alt="Image" width="500" height="500">
 
 
-### ExampleName2
+### Pass parameters to the callback function
 ```python
-# Example 2
-```
+@st.cache_data
+def get_data_from_db(parameter1, parameter2):
+    # ...
 
-## Useful Links
-- [Link1](https://example.com)
-- [Link2](https://example.com)
+
+interactive_data_table(
+    data=get_data_from_db("My param1", "My param2"),
+    refresh_data_callback=lambda: get_data_from_db("My param1", "My param2"),
+    # ...
+)
+```
