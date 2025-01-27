@@ -89,7 +89,7 @@ def edit_callback(data_row):
 def delete_callback(data_row):
     st.write(f"**Deleting** vm {data_row['name']} with ID {data_row['id']}")
 
-@st.dialog("Delete")
+@st.dialog("Connect")
 def connect_callback(data_row):
     st.write(f"**Connecting** to vm {data_row['name']} with ID {data_row['id']}")
 
