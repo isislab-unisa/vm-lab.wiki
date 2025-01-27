@@ -67,5 +67,12 @@ ssh_connection_request_format = "$SSH_URL:$SSH_PORT/?connection=$CONNECTION_ID"
 sftp_connection_request_format = "$SFTP_URL:$SFTP_PORT/?connection=$CONNECTION_ID"
 ```
 
+You can generate the Fernet key in the python console:
+```python
+>> from cryptography.fernet import Fernet 
+>> Fernet.generate_key()
+```
+
+
 ## Useful Links
 - [Official Streamlit Documentation](https://docs.streamlit.io/develop/concepts/connections/secrets-management)
