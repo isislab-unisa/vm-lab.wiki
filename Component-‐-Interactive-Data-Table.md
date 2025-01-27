@@ -81,6 +81,19 @@ def get_data_from_db():
     return result
 
 
+@st.dialog("Edit")
+def edit_callback(data_row):
+    st.write(f"**Editing** vm {data_row['name']} with ID {data_row['id']}")
+
+@st.dialog("Delete")
+def delete_callback(data_row):
+    st.write(f"**Deleting** vm {data_row['name']} with ID {data_row['id']}")
+
+@st.dialog("Delete")
+def connect_callback(data_row):
+    st.write(f"**Connecting** to vm {data_row['name']} with ID {data_row['id']}")
+
+
 interactive_data_table(
     data=get_data_from_db(),
     refresh_data_callback=get_data_from_db,
