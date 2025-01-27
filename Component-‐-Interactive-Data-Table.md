@@ -32,17 +32,94 @@ This function does not return an output, but it renders a component.
 ## Notes
 ### Usage with a Database 
 > [!IMPORTANT]
-> It is recommended to create this function to make the application more efficient. 
+> It is recommended to create a `refresh_data_callback` function to make the page more efficient. 
 > 
-> Without this, each time the user writes a filter, the table makes a new request to the database.
+> Without this, each time the user changes a filter, the table makes a new unnecessary request to the database.
+
+The `refresh_data_callback` should have the [st.cache_data decorator](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data) and should return the list of entry dictionaries.
+
+For example:
+```python
+@st.cache_data
+def get_data_from_db():
+    # Get the data from the db
+    # ...
+    
+    # Insert for each entry a "buttons_disabled" dictionary
+    # ...
+
+    # Return the list
+```
+
+Set the `refresh_data_callback` to this function. If you need to pass a parameter to it, send a lambda.
+
 
 ## Usage Example
-Practical example on how to use the code.
 
-### ExampleName1
+### No parameters
 ```python
-# Example 1
+@st.cache_data
+def get_data_from_db():
+    with get_db() as db_list:
+        print("Accessing db...")
+        vm_list = VirtualMachine.find_all(db_list)
+
+    result = []
+    for vm in vm_list:
+        vm_dict = {
+            "id": vm.id,
+            "name": vm.name,
+            "buttons_disabled": {
+                "Edit": False,
+                "Delete": True,
+                "Connect": False
+            }
+        }
+        print(vm_dict)
+        result.append(vm_dict)
+
+    return result
+
+
+interactive_data_table(
+    data=get_data_from_db(),
+    refresh_data_callback=get_data_from_db,
+    column_settings={
+        "VM ID": {
+            "column_width": 1,
+            "data_name": "id"
+        },
+        "Name": {
+            "column_width": 2,
+            "data_name": "name"
+        },
+    },
+    button_settings={
+        "Edit": {
+            "primary": False,
+            "callback": edit_callback,
+            "icon": ":material/Edit:",
+            "show_only_icon": False,
+            "help": "Edit this"
+        },
+        "Delete": {
+            "primary": False,
+            "callback": delete_callback,
+            "icon": ":material/Delete:",
+            "show_only_icon": False,
+            "help": "Delete this"
+        },
+        "Connect": {
+            "primary": True,
+            "callback": connect_callback,
+            "icon": ":material/Arrow_Forward:",
+            "show_only_icon": False
+        }
+    },
+)
 ```
+<img src="https://github.com/user-attachments/assets/dd3e974b-e64a-4fc3-adca-d8d501fb2272" alt="Image" width="500" height="500">
+
 
 ### ExampleName2
 ```python
