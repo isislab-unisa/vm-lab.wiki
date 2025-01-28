@@ -147,3 +147,24 @@ interactive_data_table(
     # ...
 )
 ```
+
+### With fixed data
+```python
+fixed_data = [
+    {
+        "id": 1,
+        "name": John,
+        "buttons_disabled": {
+            "Edit": False,
+            "Delete": True,
+            "Connect": False
+    },
+    # ...
+]
+
+
+interactive_data_table(
+    data=fixed_data,
+    # ...
+)
+```
