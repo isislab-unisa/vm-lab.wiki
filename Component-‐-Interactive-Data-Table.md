@@ -1,4 +1,4 @@
-![WIP](https://img.shields.io/badge/Path_in_the_project-WIP-8A2BE2?link=wip)
+![frontend/custom_components.py](https://img.shields.io/badge/Path_in_the_project-frontend/custom_components.py-8A2BE2?link=wip)
 
 
 ## Description
@@ -22,7 +22,7 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
    - **icon** (*str*, default=`""`): The icon (or emoji) to put before the label on the button.
    - **show_only_icon** (*bool*, default=`False`): Whether to show only the icon (if provided).
    - **help** (*str*, default=`None`): The tooltip shown when the mouse hovers on this button. If left at `None`, the tooltip is not rendered.
-- **title** (*str*, default=`None`): The title to display above the table. If left at `None`, the title is not rendered.
+- **title** (*str*, default=`None`): The title (in markdown) to display above the table. If left at `None`, the title is not rendered.
 - **clear_filters_button** (*bool*, default=`True`): Whether to display the "Clear Filters" button in the filters' menu.
 
 
