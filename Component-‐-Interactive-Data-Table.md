@@ -9,6 +9,7 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
 ## The *interactive_data_table* function
 
 ### Input
+- **key** (*str*): The unique key to give to this table's elements.
 - **data** (*list[dict]*): The data to display in the table. Each dictionary inside this list should have:
    - the data of the entry
    - **buttons_disabled** (*dict*, optional): Used to tell what button (defined in the `button_settings`) is disabled for this entry in `data`.
