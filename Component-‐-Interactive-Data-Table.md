@@ -22,6 +22,9 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
    - **icon** (*str*, default=`""`): The icon (or emoji) to put before the label on the button.
    - **show_only_icon** (*bool*, default=`False`): Whether to show only the icon (if provided).
    - **help** (*str*, default=`None`): The tooltip shown when the mouse hovers on this button. If left at `None`, the tooltip is not rendered.
+- **popover_settings** (*dict*, default=`None`): If not `None`, shows a [popover](https://docs.streamlit.io/develop/api-reference/layout/st.popover) containing all buttons defined in `button_settings`:
+   - **text** (*str*, default=`"Open"`): The text to display in the popover.
+   - **icon** (*str*, default=`None`): The icon to display in the popover.
 - **clear_filters_button** (*bool*, default=`True`): Whether to display the "Clear Filters" button in the filters' menu.
 - **title** (*str*, default=`None`): The title (in markdown) to display above the table. If left at `None`, the title is not rendered.
 - **action_header_name** (*str*, default=`"Actions"`): The string to show in the header of the buttons header.
@@ -56,13 +59,13 @@ def get_data_from_db():
 
 Set the `refresh_data_callback` to this function. If you need to pass a parameter to it, send a lambda.
 
-### Only one button that shows a dialog
-Instead of showing multiple buttons on a row, you could show only one button that opens a [dialog](https://docs.streamlit.io/develop/api-reference/execution-flow/st.dialog) with multiple options.
+### Use popover instead of buttons on the table
+Instead of showing multiple buttons on a row, you can show only one button (a popover) that shows all the buttons defined, like a dialog.
 
-To do this, pass as a callback the dialog function to the only button in the `button_settings`.
+![image_popover](https://github.com/user-attachments/assets/3239341a-2463-48c0-b72d-7d5734ec3ec6)
 
-> [!NOTE]
-> It could be possible to add a [selectbox](https://docs.streamlit.io/develop/api-reference/widgets/st.selectbox) feature instead of only buttons, but it doesn't look that great. Especially because you cannot disable the selectbox search functionality.
+
+To do this, pass a valid dictionary for `popover_settings`.
 
 ## Usage Example
 
@@ -121,21 +124,21 @@ interactive_data_table(
         "Edit": {
             "primary": False,
             "callback": edit_callback,
-            "icon": ":material/Edit:",
+            "icon": ":material/edit:",
             "show_only_icon": False,
             "help": "Edit this"
         },
         "Delete": {
             "primary": False,
             "callback": delete_callback,
-            "icon": ":material/Delete:",
+            "icon": ":material/delete:",
             "show_only_icon": False,
             "help": "Delete this"
         },
         "Connect": {
             "primary": True,
             "callback": connect_callback,
-            "icon": ":material/Arrow_Forward:",
+            "icon": ":material/arrow_forward:",
             "show_only_icon": False
         }
     },
