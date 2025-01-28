@@ -25,9 +25,10 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
 - **popover_settings** (*dict*, default=`None`): If not `None`, shows a [popover](https://docs.streamlit.io/develop/api-reference/layout/st.popover) containing all buttons defined in `button_settings`:
    - **text** (*str*, default=`"Open"`): The text to display in the popover.
    - **icon** (*str*, default=`None`): The icon to display in the popover.
+- **filters_expanded** (*bool*, default=`False`): Whether the filters are expanded or not.
 - **clear_filters_button** (*bool*, default=`True`): Whether to display the "Clear Filters" button in the filters' menu.
 - **title** (*str*, default=`None`): The title (in markdown) to display above the table. If left at `None`, the title is not rendered.
-- **action_header_name** (*str*, default=`"Actions"`): The string to show in the header of the buttons header.
+- **action_header_name** (*str*, default=`"Actions"`): The string to show in the header of the buttons' header.
 
 
 ### Output
