@@ -12,7 +12,7 @@ It is used for displaying Virtual Machines, Users and Bookmarks in the project.
 - **data** (*any*, a list of dictionaries): The data to display in the table. Each dictionary inside this list should have:
    - the data of the entry
    - **buttons_disabled** (*dict*, optional): Used to tell what button (defined in the `button_settings`) is disabled for this entry in `data`.
-- **refresh_data_callback** (*Callable*, default=`None`): Recommended using when pulling data from a database, more [below](#usage-with-a-database). Enables the "Refresh Data" button if not `None`. A function to call when the Refresh button in the filters is pressed. It *MUST* return the same kind of list of dictionaries (like `data`). 
+- **refresh_data_callback** (*Callable*, default=`None`): Highly recommended defining this when pulling data from a database, more [below](#usage-with-a-database). Enables the "Refresh Data" button if not `None`. A function to call when the Refresh button in the filters is pressed. It *MUST* return the same kind of list of dictionaries (like `data`). 
 - **column_settings** (*any*, a dictionary): It defines how should the columns be. Each key inside the dictionary represents the column type, while its value (another dictionary) represents the various settings for that column:
    - **column_width** (*int*): The width of the column.
    - **data_name** (*str*): The name of the field in the `data` input dictionary.
@@ -53,6 +53,13 @@ def get_data_from_db():
 
 Set the `refresh_data_callback` to this function. If you need to pass a parameter to it, send a lambda.
 
+### Only one button that shows a dialog
+Instead of showing multiple buttons on a row, you could show only one button that opens a [dialog](https://docs.streamlit.io/develop/api-reference/execution-flow/st.dialog) with multiple options.
+
+To do this, pass as a callback the dialog function to the only button in the `button_settings`.
+
+> [!NOTE]
+> It could be possible to add a [selectbox](https://docs.streamlit.io/develop/api-reference/widgets/st.selectbox) feature instead of only buttons, but it doesn't look that great. Especially because you cannot disable the selectbox search functionality.
 
 ## Usage Example
 
