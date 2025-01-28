@@ -67,6 +67,9 @@ Instead of showing multiple buttons on a row, you can show only one button (a po
 
 To do this, pass a valid dictionary for `popover_settings`.
 
+### Hide data in data_row
+You can store hidden data inside a list entry to use it later, as long as you don't define it in `column_settings`.
+
 ## Usage Example
 
 ### No parameters
@@ -80,6 +83,7 @@ def get_data_from_db():
     result = []
     for vm in vm_list:
         vm_dict = {
+            "original_object": vm, # Hidden object from the db ready to use
             "id": vm.id,
             "name": vm.name,
             "buttons_disabled": {
