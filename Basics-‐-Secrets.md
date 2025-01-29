@@ -65,6 +65,16 @@ sftp_credentials_request_format = "$SFTP_URL:$SFTP_PORT/api/sftp/credentials/cre
 
 ssh_connection_request_format = "$SSH_URL:$SSH_PORT/?connection=$CONNECTION_ID"
 sftp_connection_request_format = "$SFTP_URL:$SFTP_PORT/?connection=$CONNECTION_ID"
+
+######################################
+#       VM SHARING PERMISSIONS       #
+######################################
+# This represents the minimum level of authority required to access other users' VMs:
+# manager -> Admins and Managers can access these VMs 
+# admin -> Only Admins can access these VMs
+# disabled -> No one can access these VMs
+
+vm_sharing_minimum_permissions = "manager"
 ```
 
 You can generate the Fernet key in the python console:
