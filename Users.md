@@ -1,14 +1,15 @@
 ## Types of Users
 
-(WIP) There are in total 6 types of users:
-- `Unregistered` (not saved on the db): Someone who hasn't logged in, can only log in or create a new account
-- `New User`: Someone who has requested to create a new account
-- `Regular`: Someone who can access to a limited set of the standard operations 
-- `Sidekick`: Someone who can access to all the standard operations
-- `Manager`: Can view other users and connect to other people's vms
-- `Admin`: Can do everything and change the type of user to `Manager`
+There are six types of users:
+- **Unregistered**: A visitor who hasn't logged in and can only log in or create a new account.
+- **New User**: Someone who has requested to create an account and is awaiting approval.
+- **Regular**: A standard user with access to a limited set of operations.
+- **Sidekick**: A power user with full access to standard operations.
+- **Manager**: A supervisor who can view other users and connect to their virtual machines (if they're shared by the user).
+- **Admin**: The highest authority, capable of performing all actions, including promoting users to Manager.
 
 ## Access Control List
+_Note: ⚠️ means "yet to define"_
 
 ### About Virtual Machines
 
@@ -32,7 +33,7 @@
 | **Admin**           |   ✔️  |    ✔️    |    ✔️   |   ⚠️  |    ⚠️   |
 
 
-| _Assigned VMs_   | View | Connect | Create and Assign to Regular | Edit | Delete |
+| _Assign VMs_     | View | Connect | Create and Assign to Regular | Edit | Delete |
 |------------------|:----:|:-------:|:----------------------------:|:----:|:------:|
 | **Unregistered** |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
 | **New User**     |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
@@ -41,7 +42,7 @@
 | **Manager**      |   ✔️  |    ✔️    |               ✔️              |   ✔️  |    ✔️   |
 | **Admin**        |   ✔️  |    ✔️    |               ✔️              |   ✔️  |    ✔️   |
 
-Note: only to Regular?
+_Note: only to Regular?_
 
 
 ### About Bookmarks
@@ -76,6 +77,16 @@ Note: only to Regular?
 | **Sidekick**     |   ❌  |   ❌   |            ❌            |
 | **Manager**      |   ✔️  |   ✔️   |            ✔️            |
 | **Admin**        |   ✔️  |   ✔️   |            ✔️            |
+
+
+| _Promote User_   | To Regular | To Sidekick | To Manager | To Admin |
+|------------------|------------|-------------|------------|----------|
+| **Unregistered** | ❌          | ❌           | ❌          | ❌        |
+| **New User**     | ❌          | ❌           | ❌          | ❌        |
+| **Regular**      | ❌          | ❌           | ❌          | ❌        |
+| **Sidekick**     | ❌          | ❌           | ❌          | ❌        |
+| **Manager**      | ✔️          | ✔️           | ❌          | ❌        |
+| **Admin**        | ✔️          | ✔️           | ✔️          | ❌        |
 
 
 ### About Page Access
