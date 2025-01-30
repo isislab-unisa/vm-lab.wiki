@@ -1,6 +1,4 @@
-# Page Name
 ![%2Futils%2Fother.py](https://img.shields.io/badge/Path_in_the_project-%2Futils%2Fother.py-8A2BE2?link=putlinkhere)
-
 
 ## Description
 General description of the subject of this page. 
