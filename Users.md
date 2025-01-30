@@ -12,8 +12,70 @@
 
 ### About Virtual Machines
 
+| _Own VMs_        | View | Connect | Create | Delete | Edit |
+|------------------|------|---------|--------|--------|------|
+| **Unregistered** | ❌    | ❌       | ❌      | ❌      | ❌    |
+| **New User**     | ❌    | ❌       | ❌      | ❌      | ❌    |
+| **Regular**      | ✔️    | ❌       | ❌      | ❌      | ❌    |
+| **Sidekick**     | ✔️    | ✔️       | ✔️      | ✔️      | ✔️    |
+| **Manager**      | ✔️    | ✔️       | ✔️      | ✔️      | ✔️    |
+| **Admin**        | ✔️    | ✔️       | ✔️      | ✔️      | ✔️    |
+
+
+| _Other Users's VMs_ | View | Connect | Create | Edit | Delete |
+|---------------------|:----:|:-------:|:------:|:----:|:------:|
+| **Unregistered**    |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
+| **New User**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
+| **Regular**         |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
+| **Sidekick**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
+| **Manager**         |   ✔️  |    ✔️    |    ✔️   |   ⚠️  |    ⚠️   |
+| **Admin**           |   ✔️  |    ✔️    |    ✔️   |   ⚠️  |    ⚠️   |
+
+
+| _Assigned VMs_   | View | Connect | Create and Assign to Regular | Edit | Delete |
+|------------------|:----:|:-------:|:----------------------------:|:----:|:------:|
+| **Unregistered** |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
+| **New User**     |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
+| **Regular**      |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
+| **Sidekick**     |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
+| **Manager**      |   ✔️  |    ✔️    |               ✔️              |   ✔️  |    ✔️   |
+| **Admin**        |   ✔️  |    ✔️    |               ✔️              |   ✔️  |    ✔️   |
+
+Note: only to Regular?
+
 
 ### About Bookmarks
+
+| _Own Bookmarks_  | View | Create | Edit | Delete |
+|------------------|:----:|:------:|:----:|:------:|
+| **Unregistered** |   ❌  |    ❌   |   ❌  |    ❌   |
+| **New User**     |   ❌  |    ❌   |   ❌  |    ❌   |
+| **Regular**      |   ⚠️  |    ⚠️   |   ⚠️  |    ⚠️   |
+| **Sidekick**     |   ✔️  |    ✔️   |   ✔️  |    ✔️   |
+| **Manager**      |   ✔️  |    ✔️   |   ✔️  |    ✔️   |
+| **Admin**        |   ✔️  |    ✔️   |   ✔️  |    ✔️   |
+
+
+### About Users
+
+| _User_           | Login | Registration | Edit Credentials |
+|------------------|:-----:|:------------:|:----------------:|
+| **Unregistered** |   ✔️   |       ✔️      |         ❌        |
+| **New User**     |   ❌   |       ❌      |         ✔️        |
+| **Regular**      |   ❌   |       ❌      |         ✔️        |
+| **Sidekick**     |   ❌   |       ❌      |         ✔️        |
+| **Manager**      |   ❌   |       ❌      |         ✔️        |
+| **Admin**        |   ❌   |       ❌      |         ✔️        |
+
+
+| _Other Users_    | View | Block | Waiting List Management |
+|------------------|:----:|:-----:|:-----------------------:|
+| **Unregistered** |   ❌  |   ❌   |            ❌            |
+| **New User**     |   ❌  |   ❌   |            ❌            |
+| **Regular**      |   ❌  |   ❌   |            ❌            |
+| **Sidekick**     |   ❌  |   ❌   |            ❌            |
+| **Manager**      |   ✔️  |   ✔️   |            ✔️            |
+| **Admin**        |   ✔️  |   ✔️   |            ✔️            |
 
 
 ### About Page Access
