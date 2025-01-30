@@ -80,4 +80,34 @@ Note: only to Regular?
 
 ### About Page Access
 
+See [this file](https://github.com/isislab-unisa/vm-lab/blob/main/frontend/page_names.py) to see the actual page names.
+
+| _Pages: Access_  | REGISTRATION | FORGOT_CREDENTIALS | LOGIN | WAIT | LOGOUT |
+|------------------|:------------:|:------------------:|:-----:|:----:|:------:|
+| **Unregistered** |       ✔️      |          ✔️         |   ✔️   |   ❌  |    ❌   |
+| **New User**     |       ❌      |          ❌         |   ❌   |   ✔️  |    ✔️   |
+| **Regular**      |       ❌      |          ❌         |   ❌   |   ❌  |    ✔️   |
+| **Sidekick**     |       ❌      |          ❌         |   ❌   |   ❌  |    ✔️   |
+| **Manager**      |       ❌      |          ❌         |   ❌   |   ❌  |    ✔️   |
+| **Admin**        |       ❌      |          ❌         |   ❌   |   ❌  |    ✔️   |
+
+
+| _Pages: Main_    | YOU_MUST_WAIT | USER_SETTINGS | VM_CONNECTION | MAIN_PAGE_DASHBOARD | VM_SETTINGS |
+|------------------|:-------------:|:-------------:|:-------------:|:-------------------:|:-----------:|
+| **Unregistered** |       ❌       |       ❌       |       ❌       |          ❌          |      ❌      |
+| **New User**     |       ✔️       |       ✔️       |       ✔️       |          ❌          |      ❌      |
+| **Regular**      |       ❌       |       ✔️       |       ✔️       |          ✔️          |      ❌      |
+| **Sidekick**     |       ❌       |       ✔️       |       ✔️       |          ✔️          |      ✔️      |
+| **Manager**      |       ❌       |       ✔️       |       ✔️       |          ✔️          |      ✔️      |
+| **Admin**        |       ❌       |       ✔️       |       ✔️       |          ✔️          |      ✔️      |
+
+
+| _Pages: Users Management_ | USERS_LIST | USER_VIEW | WAITING_LIST |
+|---------------------------|:----------:|:---------:|:------------:|
+| **Unregistered**          |      ❌     |     ❌     |       ❌      |
+| **New User**              |      ❌     |     ❌     |       ❌      |
+| **Regular**               |      ❌     |     ❌     |       ❌      |
+| **Sidekick**              |      ❌     |     ❌     |       ❌      |
+| **Manager**               |      ✔️     |     ✔️     |       ✔️      |
+| **Admin**                 |      ✔️     |     ✔️     |       ✔️      |
 
