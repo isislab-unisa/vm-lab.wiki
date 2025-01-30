@@ -33,14 +33,14 @@ _Note: ⚠️ means "yet to define"_
 | **Admin**           |   ✔️  |    ✔️    |    ✔️   |   ⚠️  |    ⚠️   |
 
 
-| _Assign VMs_     | View | Connect | Create and Assign to Regular | Edit | Delete |
-|------------------|:----:|:-------:|:----------------------------:|:----:|:------:|
-| **Unregistered** |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
-| **New User**     |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
-| **Regular**      |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
-| **Sidekick**     |   ❌  |    ❌    |               ❌              |   ❌  |    ❌   |
-| **Manager**      |   ✔️  |    ✔️    |               ✔️              |   ✔️  |    ✔️   |
-| **Admin**        |   ✔️  |    ✔️    |               ✔️              |   ✔️  |    ✔️   |
+| _Assign VMs_     | View Assigned To | View all Assigned | Connect Assigned To | Connect all Assigned | Create and Assign to ⚠️ | Edit | Delete |
+|------------------|:----------------:|:-----------------:|:-------------------:|:--------------------:|:----------------------:|:----:|:------:|
+| **Unregistered** |         ❌        |         ❌         |          ❌          |           ❌          |            ❌           |   ❌  |    ❌   |
+| **New User**     |         ❌        |         ❌         |          ❌          |           ❌          |            ❌           |   ❌  |    ❌   |
+| **Regular**      |         ✔️        |         ❌         |          ✔️          |           ❌          |            ❌           |   ❌  |    ❌   |
+| **Sidekick**     |         ⚠️        |         ❌         |          ⚠️          |           ❌          |            ❌           |   ❌  |    ❌   |
+| **Manager**      |         ❌        |         ✔️         |          ❌          |           ✔️          |            ✔️           |   ✔️  |    ✔️   |
+| **Admin**        |         ❌        |         ✔️         |          ❌          |           ✔️          |            ✔️           |   ✔️  |    ✔️   |
 
 _Note: only to Regular?_
 
