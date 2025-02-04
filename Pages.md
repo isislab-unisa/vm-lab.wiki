@@ -6,6 +6,20 @@ Each page should also be specified in the `PageNames` class in `/frontend/page_n
 DESCRIPTIVE_PAGE_NAME = "pages/page_name.py"
 ```
 
+### Template for a page
+```python
+import streamlit as st
+
+from frontend.page_options import page_setup
+
+psd = page_setup(
+    # Options for the page
+)
+
+# Page code
+```
+
+
 ## Pages descriptions
 
 |                             |       Who can access this page      | Description                                                                                                                          |
