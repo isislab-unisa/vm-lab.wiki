@@ -31,8 +31,6 @@ flowchart TD
 
   Start -->  GetAuthenticator
   GetAuthenticator --> AuthenticatorExistsCheck
-  AuthenticatorExistsCheck -- "Yes" --> ReturnAuthenticator
-  ReturnAuthenticator --> Stop
   AuthenticatorExistsCheck -- "No, create the Authenticator Object" --> GetDbConnection
   GetDbConnection --> FetchUsers
   FetchUsers --> OrganizeCredentials
@@ -40,6 +38,8 @@ flowchart TD
   GetAuthenticationCookie --> InstantiateAuthenticator
   InstantiateAuthenticator --> SetAuthenticator
   SetAuthenticator --> ReturnAuthenticator
+  AuthenticatorExistsCheck -- "Yes" --> ReturnAuthenticator
+  ReturnAuthenticator --> Stop
 ```
 
 ## Authenticator Manipulation
