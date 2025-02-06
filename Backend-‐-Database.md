@@ -1,5 +1,9 @@
+TODO: Improve wording
 ## Database
-This project uses [PostgreSQL](https://www.postgresql.org/) as a database and [psycopg2](https://pypi.org/project/psycopg2/) as a database adapter in Python.
+Regarding the database, this project uses:
+- [PostgreSQL](https://www.postgresql.org/) as the database 
+- [psycopg2](https://pypi.org/project/psycopg2/) as a database adapter in Python
+- [SQLAlchemy](https://www.sqlalchemy.org/) to manage the database tables in Python
 
 ## Connection
 To make database queries, you need to obtain the database session with the `get_db()` function from `backend/database.py`.
@@ -11,6 +15,8 @@ To make database queries, you need to obtain the database session with the `get_
 >    # A database query
 >```
 
+## Queries
+You can use SQLAlchemy queries, but they're not simple to remember each time, so there are "shortcuts" in each table object, such as `get_by_id()`.
 
 ## Database Tables
 
