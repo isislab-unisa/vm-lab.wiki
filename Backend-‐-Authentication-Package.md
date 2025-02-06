@@ -52,6 +52,8 @@ The `add_new_user_to_authenticator_object()` function does two jobs:
 
 The removal process is done in the `remove_user_in_authenticator_object()` function.
 
+This is a summary of all three functions combined.
+
 ```mermaid
 flowchart TD
   %% Subgraph: Session State Operations
@@ -99,3 +101,33 @@ They gather data about the current user from the session state:
 
 > [!NOTE]
 > Streamlit-Authenticator puts the role in the session state with key `"roles"`.
+
+## User Data Manipulation
+These functions are in `backend/authentication/user_data_manipulation.py`.
+
+They act as an interface between the frontend and the Streamlit-Authenticator Object manipulation functions. Each one of these validates the input following the rules set in Streamlit-Authenticator's `Validator` class (e.g. string length, security requirements, etc).
+
+```mermaid
+flowchart TD
+  %% Subgraph: Session State Operations
+  subgraph Database_Operations ["Database Operations"]
+    GetDbConnection@{shape: cyl, label: "Get DB Connection"}
+    UpdateDatabase@{label: "Update Database with the New Data"}
+  end
+  style Database_Operations fill:#5f3c2599
+
+  Start@{shape: circ, label: "Start"}
+  Stop@{shape: dbl-circ, label: "Stop"}
+
+  ValidateInput@{label: "Validate All Inputs"}
+  CheckValidation{Is all input valid?}
+  Error@{shape: odd, label: "Raise Exception"}
+
+  Start --> ValidateInput
+  ValidateInput --> CheckValidation
+  CheckValidation -- "Yes" --> GetDbConnection
+  GetDbConnection --> UpdateDatabase
+  UpdateDatabase --> Stop
+  CheckValidation -- "No" --> Error
+  Error --> Stop
+```
