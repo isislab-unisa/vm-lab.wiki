@@ -43,4 +43,45 @@ flowchart TD
 ```
 
 ## Authenticator Manipulation
-### 
+
+A summary of the functions in `backend/authentication/authenticator_manipulation.py`.
+
+The `add_new_user_to_authenticator_object()` function does two jobs:
+- Adds a new user to the current session's authenticator object
+- Edits an existing user in the current session's authenticator object
+
+The removal process is done in the `remove_user_in_authenticator_object()` function.
+
+```mermaid
+flowchart TD
+  %% Subgraph: Session State Operations
+  subgraph Session_State_Operations ["Session State Operations"]
+    UpdateAuthenticator@{label: "Update Authenticator"}
+  end
+  style Session_State_Operations fill:#2a5d3399
+
+  Start@{shape: circ, label: "Start"}
+  Stop@{shape: dbl-circ, label: "Stop"}
+
+  GetOrCreateAuthenticatorObject@{shape: subproc, label: "Get Or Create Authenticator Object"}
+  CheckOperation{Operation}
+  RemoveOldUser@{label: "Remove Old User"}
+  EditRemoveOldUser@{label: "Remove Old User"}
+  AddNewUser@{label: "Add New User"}
+  Fork@{shape: fork}
+  Join@{shape: fork}
+  Merge@{shape: diamond, label: " "}
+
+  Start --> GetOrCreateAuthenticatorObject
+  GetOrCreateAuthenticatorObject --> CheckOperation
+  CheckOperation --> Fork
+  Fork -- "Add New User" --> AddNewUser
+  Fork -- "Edit User" --> EditRemoveOldUser
+  EditRemoveOldUser --> AddNewUser
+  Fork -- "Remove User" --> RemoveOldUser
+  AddNewUser --> Join
+  RemoveOldUser --> Join
+  Join --> Merge
+  Merge --> UpdateAuthenticator
+  UpdateAuthenticator --> Stop
+```
