@@ -1,3 +1,19 @@
+## Database
+This project uses [PostgreSQL](https://www.postgresql.org/) as a database and [psycopg2](https://pypi.org/project/psycopg2/) as a database adapter in Python.
+
+## Connection
+To make database queries, you need to obtain the database session with the `get_db()` function from `backend/database.py`.
+
+>[!TIP]
+>The `get_db()` function is a generator function that yields the database session object, so it must be used alongside a `with` statement.
+>```python
+>with get_db() as db:
+>    # A database query
+>```
+
+
+## Database Tables
+
 ```mermaid
 classDiagram
     class User {
