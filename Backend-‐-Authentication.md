@@ -2,7 +2,7 @@ TODO: Give description
 
 ## Authenticator Creation
 
-A summary of the **`get_or_create_authenticator_object()`** function in `backend/authentication/authenticator_creation.py`.
+This is a summary of the **`get_or_create_authenticator_object()`** function in `backend/authentication/authenticator_creation.py`.
 
 ```mermaid
 flowchart TD
@@ -121,7 +121,7 @@ These are the functions:
 > This is mostly due to the authentication cookie, and the fact that, for some reason, **it cannot be edited**.
 > After logging back in, the cookie is updated with the new username.
 
-This is a summary of all three functions combined.
+This is a summary of all functions combined.
 
 ```mermaid
 flowchart TD
