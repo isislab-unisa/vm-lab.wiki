@@ -136,7 +136,7 @@ flowchart TD
   Stop@{shape: dbl-circ, label: "Stop"}
 
   ValidateInput@{label: "Validate All Inputs"}
-  CheckValidation{Is all input valid?}
+  CheckValidation{Are all inputs valid?}
   Error@{shape: odd, label: "Raise Exception"}
 
   Start --> ValidateInput
