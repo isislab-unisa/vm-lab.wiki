@@ -107,6 +107,19 @@ These functions are in `backend/authentication/user_data_manipulation.py`.
 
 They act as an interface between the frontend and the Streamlit-Authenticator Object manipulation functions. Each one of these validates the input following the rules set in Streamlit-Authenticator's `Validator` class (e.g. string length, security requirements, etc).
 
+These are the functions:
+- `create_new_user`: Creates a new user with `add_new_user_to_authenticator_object()`
+- `edit_username`: Edits a user's username with `edit_user_in_authenticator_object()`
+- `edit_email`: Edits a user's email with `edit_user_in_authenticator_object()`
+- `edit_password`: Edits a user's password with `edit_user_in_authenticator_object()`
+- `edit_first_last_name`: Edits a user's first and/or last name with `edit_user_in_authenticator_object()`
+- `edit_role`: Edits a user's role with `edit_user_in_authenticator_object()`
+
+> [!NOTE]
+> Due to a technical limitation on how Streamlit-Authenticator works, after the user has edited its own username, they must be logged-out.
+>
+> This is mostly due to the authentication cookie, and the fact that it cannot be edited for some reason.
+
 ```mermaid
 flowchart TD
   %% Subgraph: Session State Operations
