@@ -44,7 +44,7 @@ flowchart TD
 
 ## Authenticator Manipulation
 
-A summary of the functions in `backend/authentication/authenticator_manipulation.py`.
+These functions are in `backend/authentication/authenticator_manipulation.py`.
 
 The `add_new_user_to_authenticator_object()` function does two jobs:
 - Adds a new user to the current session's authenticator object
@@ -56,7 +56,7 @@ The removal process is done in the `remove_user_in_authenticator_object()` funct
 flowchart TD
   %% Subgraph: Session State Operations
   subgraph Session_State_Operations ["Session State Operations"]
-    UpdateAuthenticator@{label: "Update Authenticator"}
+    UpdateAuthenticator@{label: "Set Authenticator"}
   end
   style Session_State_Operations fill:#2a5d3399
 
@@ -85,3 +85,17 @@ flowchart TD
   Merge --> UpdateAuthenticator
   UpdateAuthenticator --> Stop
 ```
+
+## Current User Data Getter
+
+These functions are in `backend/authentication/current_user_data.py`.
+
+They gather data about the current user from the session state:
+- Role
+- Full Name (First/Last name)
+- Username
+- Email
+- Login status (logged-in: `True`, not logged-in: `False`)
+
+> [!NOTE]
+> Streamlit-Authenticator puts the role in the session state with key `"roles"`.
