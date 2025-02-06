@@ -1,4 +1,4 @@
-TODO: Give description
+This project uses [Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) to manage authentication. It uses an object stored in the session state that contains all the users credentials in a specific format and manages cookies. 
 
 ## Authenticator Creation
 
