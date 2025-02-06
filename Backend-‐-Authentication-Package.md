@@ -115,7 +115,7 @@ These are the functions:
 - `edit_first_last_name`: Edits a user's first and/or last name with `edit_user_in_authenticator_object()`
 - `edit_role`: Edits a user's role with `edit_user_in_authenticator_object()`
 
-> [!NOTE]
+> [!IMPORTANT]
 > Due to a technical limitation on how Streamlit-Authenticator works, after the user has edited its own username, they must be logged-out.
 >
 > This is mostly due to the authentication cookie, and the fact that it cannot be edited for some reason.
