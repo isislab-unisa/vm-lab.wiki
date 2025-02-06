@@ -119,6 +119,9 @@ These are the functions:
 > Due to a technical limitation on how Streamlit-Authenticator works, after the user has edited its own username, they must be logged-out.
 >
 > This is mostly due to the authentication cookie, and the fact that it cannot be edited for some reason.
+> After logging back in, the cookie is updated with the new username.
+
+This is a summary of all three functions combined.
 
 ```mermaid
 flowchart TD
