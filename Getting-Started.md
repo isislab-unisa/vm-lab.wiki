@@ -60,8 +60,22 @@ CREATE TABLE bookmarks (
 );
 ```
 
+## Streamlit
+### Install pip Requirements
+1. Clone this repository
+2. Enable the venv
+3. `pip install -r requirements.txt`
 
-## Secrets
+### Run the application
+You can use the command:
+```shell
+streamlit run app.py
+```
+
+Or, if you're using PyCharm, you can use the `Streamlit Run App` run configuration included in the project.
+
+
+### Secrets
 The file `.streamlit/secrets.toml` is used in the project as a way to keep important **configuration variables**, like: 
 - database credentials
 - modules URLs and formats
@@ -72,7 +86,7 @@ The file `.streamlit/secrets.toml` is used in the project as a way to keep impor
 >
 > It is included in the `.gitignore` file because it contains sensitive informations.
 
-### Usage Example
+Usage Example:
 ```toml
 ################################
 #     DATABASE CONNECTION      #
