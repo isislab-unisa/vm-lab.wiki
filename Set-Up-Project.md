@@ -146,8 +146,3 @@ You can generate the Fernet key in the python console:
 >> from cryptography.fernet import Fernet 
 >> Fernet.generate_key()
 ```
-
-
-## Useful Links
-- [Official Streamlit Documentation](https://docs.streamlit.io)
-    - [Secrets](https://docs.streamlit.io/develop/concepts/connections/secrets-management)
