@@ -17,12 +17,6 @@ To perform database queries, you must obtain a database session using the `get_d
 ```python
 with get_db() as db:
     # Execute your database query here
-    # For example, get all the virtual machines of a certain user
-    all_vms_of_user = VirtualMachine.find_by_user_name(db, "jsmith")
-
-# Display them on the page
-for vm in all_vms_of_user:
-    st.write(vm)
 ```
 
 ---
@@ -30,6 +24,16 @@ for vm in all_vms_of_user:
 ## Querying the Database  
 SQLAlchemy provides a powerful querying API, but remembering all query syntax can be cumbersome.  
 To simplify common operations, each table class offers predefined helper methods such as `get_by_id()`, `find_all()`, and more.  
+
+```python
+with get_db() as db:
+    # For example, get all the virtual machines of a certain user
+    all_vms_of_user = VirtualMachine.find_by_user_name(db, "jsmith")
+
+# Display them on the page
+for vm in all_vms_of_user:
+    st.write(vm)
+```
 
 ---
 
