@@ -1,7 +1,7 @@
 Welcome to the vm-lab documentation wiki!
 
 >[!IMPORTANT]
->Start [here](https://github.com/isislab-unisa/vm-lab/wiki/Set-Up-Project) to set up the project on your machine!
+>Start [here](https://github.com/isislab-unisa/vm-lab/wiki/Getting-Started) to set up the project on your machine!
 
 ## Project Structure
 ### Backend
