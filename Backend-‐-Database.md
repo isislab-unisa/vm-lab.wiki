@@ -1,24 +1,32 @@
-TODO: Improve wording
-## Database
-Regarding the database, this project uses:
-- [PostgreSQL](https://www.postgresql.org/) as the database 
-- [psycopg2](https://pypi.org/project/psycopg2/) as a database adapter in Python
-- [SQLAlchemy](https://www.sqlalchemy.org/) to manage the database tables in Python
+## Database Overview  
+This project utilizes the following tools for database management:  
+- [PostgreSQL](https://www.postgresql.org/) – The primary database system.  
+- [psycopg2](https://pypi.org/project/psycopg2/) – A PostgreSQL adapter for Python.  
+- [SQLAlchemy](https://www.sqlalchemy.org/) – An ORM (Object-Relational Mapping) library for managing and interacting with database tables in Python.  
 
-## Connection
-To make database queries, you need to obtain the database session with the `get_db()` function from `backend/database.py`.
+---
 
->[!TIP]
->The `get_db()` function is a generator function that yields the database session object, so it must be used alongside a `with` statement.
->```python
->with get_db() as db:
->    # A database query
->```
+## Database Connection  
+To perform database queries, you must obtain a database session using the `get_db()` function from `backend/database.py`.
 
-## Queries
-You can use SQLAlchemy queries, but they're not simple to remember each time, so there are "shortcuts" in each table object, such as `get_by_id()`.
+> [!NOTE]
+> The `get_db()` function is a generator that yields a database session object. It should be used within a `with` statement to ensure proper resource management.  
 
-## Database Tables
+```python
+with get_db() as db:
+    # Execute your database query
+```
+
+---
+
+## Querying the Database  
+SQLAlchemy provides a powerful querying API, but remembering all query syntax can be cumbersome.  
+To simplify common operations, each table class offers predefined helper methods such as `get_by_id()`, `find_all()`, and more.  
+
+---
+
+## Database Schema  
+Below is a diagram of the main database tables and their relationships:  
 
 ```mermaid
 classDiagram
@@ -40,7 +48,6 @@ classDiagram
         + to_credentials_dict() dict
     }
     style User fill:#2a5d3399
-
 
     class VirtualMachine {
         + Integer id
@@ -76,3 +83,8 @@ classDiagram
     User "1" --> "0..*" VirtualMachine : owns
     User "1" --> "0..*" Bookmark : owns
 ```
+
+### Table Descriptions:
+- **User:** Stores user-related information, including login credentials and roles.  
+- **VirtualMachine:** Represents virtual machines owned by users, with encryption methods for secure handling of sensitive data like passwords and SSH keys.  
+- **Bookmark:** Contains links saved by users, categorized by name and linked to user accounts.  
