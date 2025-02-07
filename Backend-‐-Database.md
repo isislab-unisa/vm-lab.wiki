@@ -11,6 +11,8 @@ To perform database queries, you must obtain a database session using the `get_d
 
 > [!NOTE]
 > The `get_db()` function is a generator that yields a database session object. It should be used within a `with` statement to ensure proper resource management.  
+>
+> Most functions that executes a database query require that a database session object must be passed as an argument. 
 
 ```python
 with get_db() as db:
