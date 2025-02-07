@@ -3,7 +3,10 @@ The code for each page must be in the `/pages` folder.
 Each page should also be specified in the `PageNames` class in `/frontend/page_names.py` like this:
 
 ```python
-DESCRIPTIVE_PAGE_NAME = "pages/page_name.py"
+DESCRIPTIVE_PAGE_NAME = PageEntry(
+	"pages/page_file_name.py",
+	"Page Label"
+)
 ```
 
 ## The *page_setup* function
