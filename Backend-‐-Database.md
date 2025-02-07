@@ -20,7 +20,7 @@ with get_db() as db:
 
 # Display them on the page
 for vm in all_vms_of_user:
-	st.write(vm)
+    st.write(vm)
 ```
 
 ---
