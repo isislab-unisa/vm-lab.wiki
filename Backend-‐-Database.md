@@ -14,7 +14,13 @@ To perform database queries, you must obtain a database session using the `get_d
 
 ```python
 with get_db() as db:
-    # Execute your database query
+    # Execute your database query here
+    # For example, get all the virtual machines of a certain user
+    all_vms_of_user = VirtualMachine.find_by_user_name(db, "jsmith")
+
+# Display them on the page
+for vm in all_vms_of_user:
+	st.write(vm)
 ```
 
 ---
