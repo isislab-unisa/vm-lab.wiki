@@ -9,5 +9,9 @@ Welcome to the vm-lab documentation wiki!
 - [Users](https://github.com/isislab-unisa/vm-lab/wiki/Users)
 - [Authentication](https://github.com/isislab-unisa/vm-lab/wiki/Backend-%E2%80%90-Authentication)
 
-## Frontend Components
+### Frontend 
+- [Pages](https://github.com/isislab-unisa/vm-lab/wiki/Pages)
+
+
+#### Components
 - [Interactive Data Table](https://github.com/isislab-unisa/vm-lab/wiki/Component-%E2%80%90-Interactive-Data-Table)
