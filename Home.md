@@ -1,4 +1,13 @@
 Welcome to the vm-lab documentation wiki!
 
-### Start [here](https://github.com/isislab-unisa/vm-lab/wiki/Set-Up-Project) to set up the project!
+>[!IMPORTANT]
+>Start [here](https://github.com/isislab-unisa/vm-lab/wiki/Set-Up-Project) to set up the project on your machine!
 
+## Project Structure
+### Backend
+- [Database](https://github.com/isislab-unisa/vm-lab/wiki/Backend-%E2%80%90-Database)
+- [Users](https://github.com/isislab-unisa/vm-lab/wiki/Users)
+- [Authentication](https://github.com/isislab-unisa/vm-lab/wiki/Backend-%E2%80%90-Authentication)
+
+## Frontend Components
+- [Interactive Data Table](https://github.com/isislab-unisa/vm-lab/wiki/Component-%E2%80%90-Interactive-Data-Table)
