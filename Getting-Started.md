@@ -66,14 +66,6 @@ CREATE TABLE bookmarks (
 2. Enable the venv
 3. `pip install -r requirements.txt`
 
-### Run the application
-You can use the command:
-```shell
-streamlit run app.py
-```
-
-Or, if you're using PyCharm, you can use the `Streamlit Run App` run configuration included in the project.
-
 
 ### Secrets
 The file `.streamlit/secrets.toml` is used in the project as a way to keep important **configuration variables**, like: 
@@ -160,3 +152,17 @@ You can generate the Fernet key in the python console:
 >> from cryptography.fernet import Fernet 
 >> Fernet.generate_key()
 ```
+
+### Run the application
+You can use this command to run the application:
+```shell
+streamlit run app.py
+```
+
+Or, if you're using PyCharm, you can use the `Streamlit Run App` run configuration included in the project.
+
+>[!IMPORTANT]
+>Remember to also start the SSH and SFTP Modules.
+>They do not stop the running of the main project, but you cannot access the vms with the terminal and file explorer.
+
+
