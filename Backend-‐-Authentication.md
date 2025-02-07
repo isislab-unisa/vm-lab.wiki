@@ -137,13 +137,15 @@ flowchart TD
 
   ValidateInput@{label: "Validate All Inputs"}
   CheckValidation{Are all inputs valid?}
+  AuthenticatorManipulation@{shape: subproc, label: "Authenticator Manipulation"}
   Error@{shape: odd, label: "Raise Exception"}
 
   Start --> ValidateInput
   ValidateInput --> CheckValidation
   CheckValidation -- "Yes" --> GetDbConnection
   GetDbConnection --> UpdateDatabase
-  UpdateDatabase --> Stop
+  UpdateDatabase --> AuthenticatorManipulation
+  AuthenticatorManipulation --> Stop
   CheckValidation -- "No" --> Error
   Error --> Stop
 ```
