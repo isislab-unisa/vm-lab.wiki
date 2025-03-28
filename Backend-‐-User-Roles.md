@@ -122,3 +122,7 @@ See [this file](https://github.com/isislab-unisa/vm-lab/blob/main/frontend/page_
 | **Manager**               |      ✔️     |     ✔️     |       ✔️      |
 | **Admin**                 |      ✔️     |     ✔️     |       ✔️      |
 
+
+---
+## Enum
+The roles enum in the code is stored in `backend/role.py`.
