@@ -1,7 +1,7 @@
 ## Types of Users
 
 There are six types of users:
-- **Unregistered**: A visitor who hasn't logged in and can only log in or create a new account.
+- **Unregistered**: A visitor who hasn't logged in and can only log in or create a new account (not actually tracked by the system).
 - **New User**: Someone who has requested to create an account and is awaiting approval.
 - **Regular**: A standard user with access to a limited set of operations.
 - **Sidekick**: A power user with full access to standard operations.
