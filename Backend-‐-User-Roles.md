@@ -28,8 +28,10 @@ There are six types of users:
 | **New User**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
 | **Regular**         |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
 | **Sidekick**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
-| **Manager**         |   ✔️  |    ✔️    |    ✔️   |   ✔️  |    ✔️   |
+| **Manager**         |   🟡  |    🟡    |    🟡   |   🟡  |    🟡   |
 | **Admin**           |   ✔️  |    ✔️    |    ✔️   |   ✔️  |    ✔️   |
+
+_🟡: Depends on the configuration file in the secrets_
 
 
 | _Assign VMs_     | View Assigned To | View all Assigned | Connect Assigned To | Connect all Assigned | Create and Assign to | Edit | Delete |
