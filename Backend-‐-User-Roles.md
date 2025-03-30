@@ -9,7 +9,6 @@ There are six types of users:
 - **Admin**: The highest authority, capable of performing all actions, including promoting users to Manager.
 
 ## Access Control List
-_Note: ⚠️ means "yet to define"_
 
 ### About Virtual Machines
 
@@ -29,20 +28,18 @@ _Note: ⚠️ means "yet to define"_
 | **New User**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
 | **Regular**         |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
 | **Sidekick**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
-| **Manager**         |   ✔️  |    ✔️    |    ✔️   |   ⚠️  |    ⚠️   |
-| **Admin**           |   ✔️  |    ✔️    |    ✔️   |   ⚠️  |    ⚠️   |
+| **Manager**         |   ✔️  |    ✔️    |    ✔️   |   ✔️  |    ✔️   |
+| **Admin**           |   ✔️  |    ✔️    |    ✔️   |   ✔️  |    ✔️   |
 
 
-| _Assign VMs_     | View Assigned To | View all Assigned | Connect Assigned To | Connect all Assigned | Create and Assign to ⚠️ | Edit | Delete |
+| _Assign VMs_     | View Assigned To | View all Assigned | Connect Assigned To | Connect all Assigned | Create and Assign to | Edit | Delete |
 |------------------|:----------------:|:-----------------:|:-------------------:|:--------------------:|:----------------------:|:----:|:------:|
 | **Unregistered** |         ❌        |         ❌         |          ❌          |           ❌          |            ❌           |   ❌  |    ❌   |
 | **New User**     |         ❌        |         ❌         |          ❌          |           ❌          |            ❌           |   ❌  |    ❌   |
 | **Regular**      |         ✔️        |         ❌         |          ✔️          |           ❌          |            ❌           |   ❌  |    ❌   |
-| **Sidekick**     |         ⚠️        |         ❌         |          ⚠️          |           ❌          |            ❌           |   ❌  |    ❌   |
+| **Sidekick**     |         ✔️        |         ❌         |          ✔️          |           ❌          |            ❌           |   ❌  |    ❌   |
 | **Manager**      |         ❌        |         ✔️         |          ❌          |           ✔️          |            ✔️           |   ✔️  |    ✔️   |
 | **Admin**        |         ❌        |         ✔️         |          ❌          |           ✔️          |            ✔️           |   ✔️  |    ✔️   |
-
-_Note: only to Regular?_
 
 
 ### About Bookmarks
@@ -51,7 +48,7 @@ _Note: only to Regular?_
 |------------------|:----:|:------:|:----:|:------:|
 | **Unregistered** |   ❌  |    ❌   |   ❌  |    ❌   |
 | **New User**     |   ❌  |    ❌   |   ❌  |    ❌   |
-| **Regular**      |   ⚠️  |    ⚠️   |   ⚠️  |    ⚠️   |
+| **Regular**      |   ❌  |    ❌   |   ❌  |    ❌   |
 | **Sidekick**     |   ✔️  |    ✔️   |   ✔️  |    ✔️   |
 | **Manager**      |   ✔️  |    ✔️   |   ✔️  |    ✔️   |
 | **Admin**        |   ✔️  |    ✔️   |   ✔️  |    ✔️   |
