@@ -11,21 +11,21 @@ classDiagram
         + String role
         + String first_name
         + String last_name
-        + Boolean disabled (default false)
+        + Boolean disabled
     }
     style User fill:#2a5d3399
 
     class VirtualMachine {
-        + Integer id (serial)
+        + Integer id
         + String name
         + String host
         + Integer port
         + String username
-        + String password (can be null)
-        + LargeBinary ssh_key (can be null)
-        + Boolean shared (default true)
-        + Integer user_id (foreign key to user.id)
-        + String assigned_to (can be null)
+        + String password
+        + LargeBinary ssh_key
+        + Boolean shared
+        + Integer user_id
+        + String assigned_to
     }
     style VirtualMachine fill:#21385b99
 
@@ -33,7 +33,7 @@ classDiagram
         + Integer id
         + String name
         + String link
-        + Integer user_id (foreign key to user.id)
+        + Integer user_id
     }
     style Bookmark fill:#5f3c2599
 
