@@ -21,6 +21,7 @@ GitHub Wikis allow for a custom sidebar and footer using `_Sidebar.md` and `_Foo
   - Use only `H2` and `H3` headers. If you need more, use lists or a bold sentence.
 - **File names**:
   - Capitalize all words in the name.
+  - Spaces must be represented by a `-` to make the file recognizable by the wiki.
 
 
 
@@ -29,28 +30,28 @@ Badges are visual indicators used to highlight what section of the wiki is being
 
 Below are examples of badges for various sections, along with their corresponding markdown code.
 
-### Introduction Section
+### Introduction section
 ![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
 ```md
 ![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 ```
 
-### Development Section
+### Development section
 ![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 
 ```md
 ![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 ```
 
-### Deployment Section
+### Deployment section
 ![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 
 ```md
 ![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 ```
 
-### Troubleshooting Section
+### Troubleshooting section
 ![Troubleshooting Badge](https://img.shields.io/badge/Troubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
 
 ```md

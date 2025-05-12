@@ -5,7 +5,7 @@
 This wiki serves as the central hub for all documentation related to the VM-Lab project. Whether you're a new user, a developer, or a contributor, you'll find all the resources you need to get started, understand the project, and contribute.
 
 ## What you'll find here
-This wiki is organized into several sections, that can be seen in the sidebar on the left:
+This wiki is organized into several sections, that can be seen in the sidebar on the right:
 
 1. **Introduction**  
     Learn the basics of VM-Lab, including its purpose and features.

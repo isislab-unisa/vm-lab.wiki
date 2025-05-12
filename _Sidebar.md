@@ -7,6 +7,7 @@
 - [Contributing to the Wiki](Contributing-to-the-Wiki)
 
 ### Development
+- [Dev Environment Setup](Dev-Environment-Setup)
 - [Project Structure](Project-Structure)
   - [Backend](Backend)
   - [Frontend](Frontend)
