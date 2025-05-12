@@ -15,18 +15,18 @@ VM-Lab can be set up using two different approaches, depending on your preferenc
 >
 > If you're contributing to the project internals, consider the **local development setup**.
 
-### [Local Development Setup](Local-Development-Setup)
-A traditional method that gives you full control and insight into the environment.
+### Local Development Setup
+A traditional method that gives you full control and insight into the environment. See how to achieve this [here](Local-Development-Setup).
 
-- More complex to configure
-- Requires manual installation of dependencies
-- Ideal for debugging and contributing to the core codebase
+- More complex to configure.
+- Requires manual installation of dependencies.
+- Ideal for debugging and contributing to the core codebase.
 
-### [Docker-Based Setup](Docker-Setup)
-A faster, containerized method ideal for quick starts and consistent environments.
-- Easy to set up
-- *Mostly (see the page for more details)* pre-configured environment using Docker Compose
-- Great for testing and deployment across systems
+### Docker-Based Setup
+A faster, containerized method ideal for quick starts and consistent environments. See how to achieve this [here](Docker-Setup).
+- Easy to set up.
+- *Mostly (see the page for more details)* pre-configured environment using Docker Compose.
+- Great for testing and deployment across systems.
 
 
 
