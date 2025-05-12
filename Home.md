@@ -19,4 +19,4 @@ This wiki is organized into several sections:
 
 
 ## How to Contribute to the Wiki
-Check out the [Contributing to the Wiki](Contributing-to-the-Wiki.md) page for guidelines on how to contribute to this documentation.
+Check out the [Contributing to the Wiki](Contributing-to-the-Wiki) page for guidelines on how to contribute to this documentation.
