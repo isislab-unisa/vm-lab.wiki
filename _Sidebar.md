@@ -18,8 +18,6 @@
 
 ### Deployment
 - [Docker Setup](Docker-Setup)
-- [Environment Variables](Environment-Variables)
-- [Production Deployment](Production-Deployment)
 
 ### Troubleshooting
 - [Common Issues](Common-Issues)
