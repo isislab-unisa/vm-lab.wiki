@@ -2,9 +2,6 @@
 
 This wiki serves as the central hub for all documentation related to the VM-Lab project. Whether you're a new user, a developer, or a contributor, you'll find all the resources you need to get started, understand the project, and contribute.
 
-## About VM-Lab
-TODO
-
 ## What You'll Find Here
 This wiki is organized into several sections:
 
@@ -21,15 +18,10 @@ This wiki is organized into several sections:
    Find solutions to common issues.
 
 
-## How to Contribute
-We welcome contributions from the community! Check out the [Contributing to the Wiki](Contributing-to-the-Wiki.md) page for guidelines on how to contribute to this documentation.
+## How to Contribute to the Wiki
+Check out the [Contributing to the Wiki](Contributing-to-the-Wiki.md) page for guidelines on how to contribute to this documentation.
 
 ## Useful Links
 - [Main GitHub Repository](https://github.com/isislab-unisa/vm-lab)
 - [SSH Module GitHub Repository](https://github.com/isislab-unisa/alfresco-ssh)
 - [SFTP Module GitHub Repository](https://github.com/isislab-unisa/alfresco-sftp)
-
-## Get Started
-Ready to dive in? Start with the [Introduction](Introduction.md) section to learn more about VM-Lab and how to use it effectively.
-
-Thank you for being part of the VM-Lab community!
