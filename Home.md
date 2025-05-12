@@ -20,8 +20,3 @@ This wiki is organized into several sections:
 
 ## How to Contribute to the Wiki
 Check out the [Contributing to the Wiki](Contributing-to-the-Wiki.md) page for guidelines on how to contribute to this documentation.
-
-## Useful Links
-- [Main GitHub Repository](https://github.com/isislab-unisa/vm-lab)
-- [SSH Module GitHub Repository](https://github.com/isislab-unisa/alfresco-ssh)
-- [SFTP Module GitHub Repository](https://github.com/isislab-unisa/alfresco-sftp)
