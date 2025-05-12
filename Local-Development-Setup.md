@@ -137,4 +137,4 @@ run_windows.bat
 
 If you're using PyCharm, you can use the `Streamlit Run App` run configuration included in the `.idea` folder.
 
-![PyCharm Streamlit Run App](Pycharm-Streamlit-Run-App.png)
+![PyCharm Streamlit Run App](images/Pycharm-Streamlit-Run-App.png)
