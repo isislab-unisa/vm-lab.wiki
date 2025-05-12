@@ -1,37 +1,24 @@
-![%2Futils%2Fother.py](https://img.shields.io/badge/Path_in_the_project-%2Futils%2Fother.py-8A2BE2?link=putlinkhere)
+## Overview
+Provide a brief description of the topic covered in this page.
 
-## Description
-General description of the subject of this page. 
-Explains what it is used for, its role in the project and its functionalities.
+## Prerequisites
+List any requirements or dependencies needed to follow this guide.
 
-## *FunctionName*
-Describes input, output or eventual dependencies.
-
-### Input
+## Input
 - **ParameterName1** (*type*): Description
 - **ParameterName2** (*type*): Description
 
-
-### Output
+## Output
 - **PossibleValue1** (*type*): Description
 - **PossibleValue2** (*type*): Description
 
-## Usage Example
-Practical example on how to use the code.
-
-### ExampleName1
-```python
-# Example 1
-```
-
-### ExampleName2
-```python
-# Example 2
-```
+## Examples
+Provide code snippets, screenshots, or examples to clarify the steps.
 
 ## Notes
-Any additional notes or details about the component, such as limitations, warnings, or suggestions for optimal use.
+Additional information, best practices...
 
-## Useful Links
-- [Link1](https://example.com)
-- [Link2](https://example.com)
+### Useful Links
+- [Link 1](link1)
+- [Link 2](link2)
+- [Link 3](link3)
