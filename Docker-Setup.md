@@ -17,34 +17,35 @@ Ensure Docker is running, and you have the correct permissions to use it (e.g., 
 ## Steps
 1. Clone the [VM Lab main repository](https://github.com/isislab-unisa/vm-lab) to your machine.
 
-```sh
-git clone https://github.com/isislab-unisa/vm-lab.git
-```
+   ```sh
+   git clone https://github.com/isislab-unisa/vm-lab.git
+   ```
 
 2. Edit the `first_users.yaml` file to define initial users.
-
+   ```yaml
+   first_users:
+      # Example User 1
+      - username: jsmith
+         email: jsmith@gmail.com
+         first_name: John
+         last_name: Smith
+         password: abc
+         role: admin
+      
+      # Example User 2
+      - username: rbriggs
+         email: rbriggs@gmail.com
+         first_name: Rebecca
+         last_name: Briggs
+         password: def
+         role: regular
+   ```
+   
 > [!CAUTION]
 > Do not include sensitive credentials.
 > Use simple default values and change them later via the system UI.
 
-```yaml
-first_users:
-    # Example User 1
-    - username: jsmith
-      email: jsmith@gmail.com
-      first_name: John
-      last_name: Smith
-      password: abc
-      role: admin
-    
-    # Example User 2
-    - username: rbriggs
-      email: rbriggs@gmail.com
-      first_name: Rebecca
-      last_name: Briggs
-      password: def
-      role: regular
-```
+
 
 3. If needed, edit the `template_secrets.toml` file to configure the settings of the system. For example: 
    - The name of the authentication cookie.
@@ -57,6 +58,6 @@ first_users:
    - Pull the Dockerfile from the SSH module and SFTP module repositories and build them.
    - Build the main app from the Dockerfile of VM Lab.
 
-```sh
-docker compose up -d
-```
+   ```sh
+   docker compose up -d
+   ```

@@ -20,7 +20,7 @@ Ensure you have the following installed on your machine:
 > [!WARNING]
 > You must use the Python Version **3.12**.
 >
-> The latest version that I've tested is the number **9**, but I'm not sure if it works even for the numbers above it.
+> The latest minor version that I've tested is the number **9**, but I'm not sure if it works even for the numbers above it.
 
 Also, ensure that the two modules are active before building the main app:
 - [SSH Module](https://github.com/isislab-unisa/alfresco-ssh)
@@ -81,28 +81,28 @@ Also, ensure that the two modules are active before building the main app:
 
 7. Edit the `first_users.yaml` file to define initial users.
 
-    > [!CAUTION]
-    > Do not include sensitive credentials.
-    > Use simple default values and change them later via the system UI.
-
-    ```yaml
-    first_users:
-        # Example User 1
-        - username: jsmith
-        email: jsmith@gmail.com
-        first_name: John
-        last_name: Smith
-        password: abc
-        role: admin
-        
-        # Example User 2
-        - username: rbriggs
-        email: rbriggs@gmail.com
-        first_name: Rebecca
-        last_name: Briggs
-        password: def
-        role: regular
-    ```
+   ```yaml
+   first_users:
+      # Example User 1
+      - username: jsmith
+         email: jsmith@gmail.com
+         first_name: John
+         last_name: Smith
+         password: abc
+         role: admin
+      
+      # Example User 2
+      - username: rbriggs
+         email: rbriggs@gmail.com
+         first_name: Rebecca
+         last_name: Briggs
+         password: def
+         role: regular
+   ```
+   
+> [!CAUTION]
+> Do not include sensitive credentials.
+> Use simple default values and change them later via the system UI.
 
 8. Edit `template_secrets.toml` to match your local environment (e.g., database user, password, etc.).
 
