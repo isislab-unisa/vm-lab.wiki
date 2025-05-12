@@ -7,13 +7,13 @@
 - [Contributing to the Wiki](Contributing-to-the-Wiki)
 
 ### Development
-- [Project Structure](development/project-structure/Project-Structure)
-  - [Backend](development/project-structure/backend/Backend)
-  - [Frontend](development/project-structure/frontend/Frontend)
-- [Key Components](development/Key-Components)
-- [Adding New Pages](development/Adding-New-Pages)
-- [Extending Functionality](development/Extending-Functionality)
-- [Debugging Tips](development/Debugging-Tips)
+- [Project Structure](Project-Structure)
+  - [Backend](Backend)
+  - [Frontend](Frontend)
+- [Key Components](Key-Components)
+- [Adding New Pages](Adding-New-Pages)
+- [Extending Functionality](Extending-Functionality)
+- [Debugging Tips](Debugging-Tips)
 
 ### Deployment
 - [Docker Setup](Docker-Setup)
