@@ -13,7 +13,7 @@ Alternatively, you can contribute in the browser on the Wiki page of the reposit
 ## Sidebar and footer
 GitHub Wikis allow for a custom sidebar and footer using `_Sidebar.md` and `_Footer.md` files respectively. These files are automatically rendered by GitHub when they exist in the wiki root.
 
-## Documentation Standards
+## Documentation standards
 - **Bullet lists / Numeric lists**:
   - When a sentence is over, write a dot.
 - **Headers**:
@@ -25,33 +25,36 @@ GitHub Wikis allow for a custom sidebar and footer using `_Sidebar.md` and `_Foo
 
 
 ## Badges
+Badges are visual indicators used to highlight what section of the wiki is being viewed. They should be set at the top of the page. 
+
+Below are examples of badges for various sections, along with their corresponding markdown code.
 
 ### Introduction Section
 ![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
 ```md
-![Static Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
+![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 ```
 
 ### Development Section
-![Static Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 
 ```md
-![Static Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 ```
 
 ### Deployment Section
-![Static Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
+![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 
 ```md
-![Static Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
+![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 ```
 
-### Trubleshooting Section
-![Static Badge](https://img.shields.io/badge/Trubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+### Troubleshooting Section
+![Troubleshooting Badge](https://img.shields.io/badge/Troubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
 
 ```md
-![Static Badge](https://img.shields.io/badge/Trubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+![Troubleshooting Badge](https://img.shields.io/badge/Troubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
 ```
 
 ## Templates
@@ -87,7 +90,7 @@ Additional information, best practices...
 ### Function or component page
 
 ```md
-![Static Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 
 ## Overview
 Provide a brief description of the `function` or `component` covered in this page.

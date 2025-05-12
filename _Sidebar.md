@@ -20,5 +20,5 @@
 - [Environment Variables](Environment-Variables)
 - [Production Deployment](Production-Deployment)
 
-### Trubleshooting
+### Troubleshooting
 - [Common Issues](Common-Issues)
