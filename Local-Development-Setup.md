@@ -7,7 +7,7 @@ A guide to setting up and using VM Lab in a **local** environment.
 > Approach recommended for the **developement environment**.
 
 ## IDE Compatibility
-VM-Lab development works with popular Python IDEs:
+VM-Lab development works with popular Python IDEs, like:
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 
@@ -16,6 +16,11 @@ VM-Lab development works with popular Python IDEs:
 Ensure you have the following installed on your machine:
 - [PostgreSQL](https://www.postgresql.org/)
 - [Python 3.12.9](https://www.python.org/downloads/release/python-3129/)
+
+> [!WARNING]
+> You must use the Python Version **3.12**.
+>
+> The latest version that I've tested is the number **9**, but I'm not sure if it works even for the numbers above it.
 
 Also, ensure that the two modules are active before building the main app:
 - [SSH Module](https://github.com/isislab-unisa/alfresco-ssh)
@@ -31,9 +36,9 @@ Also, ensure that the two modules are active before building the main app:
     ```
 ### Database configuration
 
-2. Connect to PostgreSQL: 
-   - Via the `psql` command line tool.
-   - Via the PyCharm query console, after defining the PostgreSQL data source.
+2. Connect to PostgreSQL using either of the following methods:
+   - `psql` command line tool.
+   - PyCharm's query console (after defining the PostgreSQL data source).
 
 3. Create the database by executing this query:
 
@@ -47,23 +52,23 @@ Also, ensure that the two modules are active before building the main app:
         IS_TEMPLATE = False;
     ```
 
-3. Create the tables by executing the `init-db.sql` query file, or by copy and pasting its content in the console.
+3. Create the tables by running the `init-db.sql` script, or pasting its content directly into your SQL console.
 
 ### Application configuration
 
-4. Create the Python venv:
+4. Create the Python Virtual Environment:
 
     ```sh
     python -m venv venv
     ```
 
-5. Enable the Python venv:  
+5. Activate the Python Virtual Environment.  
 
-    **Linux/macOS**
+    **Linux/macOS**:
     ```sh
     source venv/bin/activate
     ```
-    **Windows Powershell**
+    **Windows PowerShell**:
     ```powershell
     venv\Scripts\Activate.ps1
     ```
@@ -99,7 +104,7 @@ Also, ensure that the two modules are active before building the main app:
         role: regular
     ```
 
-8. Edit the `template_secrets.toml` file to configure the settings of the system. In this case, you should edit the entire file to match your actual local environment (like the database user).
+8. Edit `template_secrets.toml` to match your local environment (e.g., database user, password, etc.).
 
 9. Rename the `template_secrets.toml` file to `secrets.toml` and move it to the `.streamlit` folder.
 
@@ -109,32 +114,32 @@ Also, ensure that the two modules are active before building the main app:
 
 ## Running the application
 
-There are three ways to run the application.
+You can run the application in several ways:
 
-### Streamlit command
+### Streamlit CLI
 
-This is the default command to run the application from the command line.
+Run the app directly with Streamlit:
 
 ```shell
 streamlit run app.py
 ```
 
-### Scripts
+### Provided Scripts
 
-In the main repository there are two scripts, `run_unix.sh` and `run_windows`. Use them to automatically start the venv and run the application.
+Use the provided platform-specific scripts to activate the environment and run the app.
 
-**Linux/macOS**
+**Linux/macOS**:
 ```sh
 ./run_unix.sh
 ```
 
-**Windows**
+**Windows**:
 ```cmd
 run_windows.bat
 ```
 
 ### PyCharm
 
-If you're using PyCharm, you can use the `Streamlit Run App` run configuration included in the `.idea` folder.
+If you're using PyCharm, select the "Streamlit Run App" configuration found in the `.idea` directory.
 
 ![PyCharm Streamlit Run App](images/Pycharm-Streamlit-Run-App.png)
