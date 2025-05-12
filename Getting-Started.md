@@ -10,7 +10,7 @@ VM-Lab development works with popular Python IDEs:
 
 VM-Lab can be set up using two different approaches, depending on your preferences and environment.
 
-> [!NOTE] Recommendation
+> [!NOTE]
 > If you're just exploring or want a quick start, go with the **Docker setup**. 
 >
 > If you're contributing to the project internals, consider the **local development setup**.
