@@ -1,3 +1,5 @@
+![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
+
 ## Start contributing
 To contribute to this GitHub Wiki, you can clone it locally using the following command:
 

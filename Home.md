@@ -21,4 +21,4 @@ This wiki is organized into several sections, that can be seen in the sidebar on
 
 
 ## How to contribute to the wiki
-Check out the [Contributing to the Wiki](Contributing-to-the-Wiki) page for guidelines on how to contribute to this documentation.
+Check out the [Contributing to the Wiki](Contributing-To-The-Wiki) page for guidelines on how to contribute to this documentation.

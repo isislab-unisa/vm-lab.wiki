@@ -2,9 +2,9 @@
 
 ### Introduction
 - [Home](Home)
+- [Contributing to the Wiki](Contributing-To-The-Wiki)
 - [Getting Started](Getting-Started)
 - [User Guide](User-Guide)
-- [Contributing to the Wiki](Contributing-to-the-Wiki)
 
 ### Development
 - [Dev Environment Setup](Dev-Environment-Setup)
