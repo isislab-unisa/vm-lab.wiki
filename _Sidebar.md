@@ -1,6 +1,3 @@
-```markdown
-# Sidebar
-
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Setup Guide](Setup-Guide)
@@ -9,4 +6,3 @@
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 - [Changelog](Changelog)
-```
