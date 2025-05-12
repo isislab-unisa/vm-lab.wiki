@@ -19,6 +19,8 @@ This wiki is organized into several sections, that can be seen in the sidebar on
 4. **Troubleshooting**  
    Find solutions to common issues.
 
+> [!IMPORTANT]
+> Get started [here](Getting-Started.md).
 
 ## How to contribute to the wiki
 Check out the [Contributing to the Wiki](Contributing-To-The-Wiki) page for guidelines on how to contribute to this documentation.

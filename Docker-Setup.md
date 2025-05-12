@@ -52,12 +52,14 @@ Ensure Docker is running, and you have the correct permissions to use it (e.g., 
    - The cookie expiry.
    - The VM minimum sharing permissions.
 
-4. Start the Docker Compose process. This will:
-   - Create the PostgreSQL database and volume.
-   - Create the database tables from the `init-db.sql` file.
-   - Pull the Dockerfile from the SSH module and SFTP module repositories and build them.
-   - Build the main app from the Dockerfile of VM Lab.
+4. Start the Docker Compose process:
 
    ```sh
    docker compose up -d
    ```
+
+   This will:
+   - Create the PostgreSQL database and volume.
+   - Create the database tables from the `init-db.sql` file.
+   - Pull the Dockerfile from the SSH module and SFTP module repositories and build them.
+   - Build the main app from the Dockerfile of VM Lab.

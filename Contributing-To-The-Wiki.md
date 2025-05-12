@@ -7,8 +7,10 @@ To contribute to this GitHub Wiki, you can clone it locally using the following 
 git clone https://github.com/isislab-unisa/vm-lab.wiki.git
 ```
 
->[!IMPORTANT]
->GitHub Wikis do not support folder structures, so all files are stored in the root directory.
+> [!IMPORTANT]
+> GitHub Wikis do not support pages in folders, so all pages files are stored in the root directory.
+>
+> But storing images in other folders **works**.
 
 Alternatively, you can contribute in the browser on the Wiki page of the repository.
 
