@@ -10,13 +10,6 @@ git clone https://github.com/isislab-unisa/vm-lab.wiki.git
 
 Alternatively, you can contribute in the browser on the Wiki page of the repository.
 
-## Wiki Structure
-This documentation is organized into four main sections:
-1. **Introduction**: Provides an overview and essential guides for new users.
-2. **Development**: Covers technical aspects and guidance for contributors.
-3. **Deployment**: Instructions for setting up and deploying the project in various environments.
-4. **Troubleshooting**: Tips and solutions for common problems and debugging techniques.
-
 ## Sidebar and Footer
 GitHub Wikis allow for a custom sidebar and footer using `_Sidebar.md` and `_Footer.md` files respectively. These files are automatically rendered by GitHub when they exist in the wiki root.
 

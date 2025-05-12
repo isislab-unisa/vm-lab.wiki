@@ -13,6 +13,7 @@
 - [Key Components](Key-Components)
 - [Adding New Pages](Adding-New-Pages)
 - [Extending Functionality](Extending-Functionality)
+- [Debugging](Debugging)
 
 ### Deployment
 - [Docker Setup](Docker-Setup)
@@ -21,4 +22,3 @@
 
 ### Trubleshooting
 - [Common Issues](Common-Issues)
-- [Debugging](Debugging)
