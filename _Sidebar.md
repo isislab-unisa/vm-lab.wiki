@@ -7,7 +7,7 @@
 - [User Guide](User-Guide)
 
 ### Development
-- [Dev Environment Setup](Dev-Environment-Setup)
+- [Local Development Setup](Local-Development-Setup)
 - [Project Structure](Project-Structure)
   - [Backend](Backend)
   - [Frontend](Frontend)

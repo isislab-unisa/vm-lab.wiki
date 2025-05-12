@@ -1,11 +1,5 @@
 ![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
-## IDE Compatibility
-VM-Lab development works with popular Python IDEs:
-- [Visual Studio Code](https://code.visualstudio.com/)
-- [PyCharm](https://www.jetbrains.com/pycharm/)
-
-
 ## Project Setup
 
 VM-Lab can be set up using two different approaches, depending on your preferences and environment.

@@ -1,13 +1,13 @@
 ![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 
 ## Overview
-A guide to setting up and using VM Lab in a Docker environment.
+A guide to setting up and using VM Lab in a **Docker** environment.
 
 > [!NOTE]
 > Approach recommended for the **production environment**.
 
 ## Prerequisites
-Have installed on your machine: 
+Ensure you have the following installed on your machine:
 - [Docker](https://docs.docker.com/engine/)
 - [Docker Compose](https://docs.docker.com/compose/)
 - [Docker Desktop](https://docs.docker.com/desktop/) *(optional for GUI-based management)*
@@ -53,6 +53,7 @@ first_users:
 
 4. Start the Docker Compose process. This will:
    - Create the PostgreSQL database and volume.
+   - Create the database tables from the `init-db.sql` file.
    - Pull the Dockerfile from the SSH module and SFTP module repositories and build them.
    - Build the main app from the Dockerfile of VM Lab.
 
