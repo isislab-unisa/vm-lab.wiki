@@ -1,9 +1,11 @@
-**Welcome to the VM-Lab Documentation Wiki!**
+![Static Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
+
+### Welcome to the VM-Lab Documentation Wiki!
 
 This wiki serves as the central hub for all documentation related to the VM-Lab project. Whether you're a new user, a developer, or a contributor, you'll find all the resources you need to get started, understand the project, and contribute.
 
-## What You'll Find Here
-This wiki is organized into several sections:
+## What you'll find here
+This wiki is organized into several sections, that can be seen in the sidebar on the left:
 
 1. **Introduction**  
     Learn the basics of VM-Lab, including its purpose and features.
@@ -18,5 +20,5 @@ This wiki is organized into several sections:
    Find solutions to common issues.
 
 
-## How to Contribute to the Wiki
+## How to contribute to the wiki
 Check out the [Contributing to the Wiki](Contributing-to-the-Wiki) page for guidelines on how to contribute to this documentation.

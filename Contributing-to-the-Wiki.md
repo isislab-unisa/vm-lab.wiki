@@ -1,4 +1,4 @@
-## Start Contributing
+## Start contributing
 To contribute to this GitHub Wiki, you can clone it locally using the following command:
 
 ```sh
@@ -10,15 +10,57 @@ git clone https://github.com/isislab-unisa/vm-lab.wiki.git
 
 Alternatively, you can contribute in the browser on the Wiki page of the repository.
 
-## Sidebar and Footer
+## Sidebar and footer
 GitHub Wikis allow for a custom sidebar and footer using `_Sidebar.md` and `_Footer.md` files respectively. These files are automatically rendered by GitHub when they exist in the wiki root.
+
+## Documentation Standards
+- **Bullet lists / Numeric lists**:
+  - When a sentence is over, write a dot.
+- **Headers**:
+  - Capitalize only the first letter of the sentence.
+  - Use only `H2` and `H3` headers. If you need more, use lists or a bold sentence.
+- **File names**:
+  - Capitalize all words in the name.
+
+
+
+## Badges
+
+### Introduction Section
+![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
+
+```md
+![Static Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
+```
+
+### Development Section
+![Static Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+
+```md
+![Static Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+```
+
+### Deployment Section
+![Static Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
+
+```md
+![Static Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
+```
+
+### Trubleshooting Section
+![Static Badge](https://img.shields.io/badge/Trubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+
+```md
+![Static Badge](https://img.shields.io/badge/Trubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+```
 
 ## Templates
 Use the following templates to maintain consistency and clarity across all wiki pages.
 
-
-### General Page
+### General page
 ```md
+![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
+
 ## Overview
 Provide a brief description of the topic covered in this page.
 
@@ -36,15 +78,17 @@ Provide code snippets, screenshots, or examples to clarify the steps.
 ## Notes
 Additional information, best practices...
 
-### Useful Links
+### Useful links
 - [Link 1](link1)
 - [Link 2](link2)
 - [Link 3](link3)
 ```
 
-### Function or Component Page
+### Function or component page
 
 ```md
+![Static Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+
 ## Overview
 Provide a brief description of the `function` or `component` covered in this page.
 
@@ -52,12 +96,12 @@ Provide a brief description of the `function` or `component` covered in this pag
 List any requirements or dependencies needed to follow this guide.
 
 ## Input
-- **ParameterName1** (*type*): Description
-- **ParameterName2** (*type*): Description
+- **ParameterName1** (*type*): Description.
+- **ParameterName2** (*type*): Description.
 
 ## Output
-- **PossibleValue1** (*type*): Description
-- **PossibleValue2** (*type*): Description
+- **PossibleValue1** (*type*): Description.
+- **PossibleValue2** (*type*): Description.
 
 ## Examples
 Provide code snippets, screenshots, or examples to clarify the steps.
@@ -65,11 +109,11 @@ Provide code snippets, screenshots, or examples to clarify the steps.
 ## Notes
 Additional information, best practices...
 
-### Useful Links
+### Useful links
 - [Link 1](link1)
 - [Link 2](link2)
 - [Link 3](link3)
 ```
 
-## Useful Links
+## Useful links
 For more info refer to the [GitHub Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki) page.
