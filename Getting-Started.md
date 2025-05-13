@@ -2,7 +2,7 @@
 
 ## Project Setup
 
-VM-Lab can be set up using two different approaches, depending on your preferences and environment.
+VM Lab can be set up using two different approaches, depending on your preferences and environment.
 
 > [!NOTE]
 > If you're just exploring or want a quick start, go with the **Docker setup**. 
