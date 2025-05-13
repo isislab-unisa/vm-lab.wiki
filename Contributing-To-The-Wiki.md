@@ -64,6 +64,39 @@ Below are examples of badges for various sections, along with their correspondin
 ![Troubleshooting Badge](https://img.shields.io/badge/Troubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
 ```
 
+## Graphs
+You can use [Mermaid](https://mermaid.js.org/syntax/flowchart.html) to create graphs in Markdown and render them when viewing the page.
+
+
+### Colors of nodes
+
+Use the `classDef` to define a class and input the style:
+- `fill`: background color
+- `stroke`: border color
+- `color`: font color
+
+```
+graph TD
+  MyNode[Configuration]:::myclass 
+  classDef myclass fill:#1E90FF,stroke:#000,color:#1E90FF;
+```
+
+### Icons in labels
+You can use [FontAwesome](https://fontawesome.com/search) icons by adding this CSS in the page.
+
+```html
+<!-- Used for icons in the mermaid graph -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+```
+
+Use an icon like this:
+
+```
+graph TD
+	MyNode[fa:fa-user MyLabel]
+```
+
+
 ## Templates
 Use the following templates to maintain consistency and clarity across all wiki pages.
 
