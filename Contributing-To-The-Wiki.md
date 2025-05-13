@@ -81,21 +81,6 @@ graph TD
   classDef myclass fill:#1E90FF,stroke:#000,color:#1E90FF;
 ```
 
-### Icons in labels
-You can use [FontAwesome](https://fontawesome.com/search) icons by adding this CSS in the page.
-
-```html
-<!-- Used for icons in the mermaid graph -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-```
-
-Use an icon like this:
-
-```
-graph TD
-	MyNode[fa:fa-user MyLabel]
-```
-
 
 ## Templates
 Use the following templates to maintain consistency and clarity across all wiki pages.

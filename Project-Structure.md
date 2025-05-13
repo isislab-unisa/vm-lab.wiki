@@ -8,12 +8,6 @@ This project is organized into multiple sections, each responsible for a key asp
 3. Utilities: Helper functions, tools, and reusable code modules.
 4. Configuration & Setup: Environment configuration, deployment and run scripts.
 
-<!-- Used for icons in the mermaid graph -->
-<link
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-  rel="stylesheet"
-/>
-
 ```mermaid
 graph TD
     Config[fa:fa-gears Configuration]:::config
