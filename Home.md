@@ -22,7 +22,9 @@ This wiki is organized into several sections, that can be seen in the sidebar on
 
 
 > [!IMPORTANT]
-> Get started [here](Getting-Started.md).
+> If you want to get the system on your machine, see the [get started page](Getting-Started.md).
+>
+> If you want to see how the system works as a user, see the [user guide](User-Guide.md).
 
 ## How to contribute to the wiki
 Check out the [Contributing to the Wiki](Contributing-To-The-Wiki) page for guidelines on how to contribute to this documentation.
