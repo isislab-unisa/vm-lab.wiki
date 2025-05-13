@@ -10,7 +10,7 @@ The Access Control List (ACL) and role-based permissions system used in the appl
 The file `backend/role.py` centralizes role definitions and provides helper functions for enforcing role-based permissions throughout the application:
 - Lists all possible user roles: 
   - `ADMIN`
-  - `MANAGER `
+  - `MANAGER`
   - `SIDEKICK`
   - `REGULAR`
   - `NEW_USER`

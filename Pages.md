@@ -1,3 +1,5 @@
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=black)
+
 ## Creating a new page
 The code for each page must be in the `/pages` folder. 
 Each page should also be specified in the `PageNames` class in `/frontend/page_names.py` like this:
@@ -59,6 +61,9 @@ psd = page_setup(
 
 
 ## Pages descriptions
+
+> [!WARNING]
+> The page names could change in the future. See [this file](https://github.com/isislab-unisa/vm-lab/blob/main/frontend/page_names.py) to see the actual page names.
 
 |                             |       Who can access this page      | Description                                                                                                                          |
 |-----------------------------|:-----------------------------------:|--------------------------------------------------------------------------------------------------------------------------------------|

@@ -22,8 +22,7 @@
   - [Access Control List](Access-Control-List)
 - [Frontend](Frontend)
   - [Pages](Pages)
-  - [Custom Components](Custom-Components)
-    - [Interactive Data Table](Interactive-Data-Table)
+  - [Interactive Data Table](Interactive-Data-Table)
 - [Utilities](Utilities)
 - [Configuration & Setup](Configuration-&-Setup)
 
