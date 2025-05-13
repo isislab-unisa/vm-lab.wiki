@@ -1,4 +1,4 @@
-![frontend/custom_components.py](https://img.shields.io/badge/Path_in_the_project-frontend/custom_components.py-8A2BE2?link=wip)
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=black)
 
 
 ## Description

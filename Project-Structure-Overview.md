@@ -5,7 +5,7 @@ This project is organized into multiple sections, each responsible for a key asp
 1. [Backend](Backend): Core logic, authentication and database integration.
 2. [Frontend](Frontend): User interface and interactivity, primarily using Streamlit.
 3. [Utilities](Utilities): Helper functions and exceptions.
-4. [Configuration & Setup](Configuration-&-Setup): Environment configuration, deployment and run scripts.
+4. [Configuration Files](Configuration-Files): Environment configuration, deployment and run scripts.
 
 ```mermaid
 graph TD

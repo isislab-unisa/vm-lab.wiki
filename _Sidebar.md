@@ -24,7 +24,7 @@
   - [Pages](Pages)
   - [Interactive Data Table](Interactive-Data-Table)
 - [Utilities](Utilities)
-- [Configuration & Setup](Configuration-&-Setup)
+- [Configuration Files](Configuration-Files)
 
 ### Deployment
 - [Docker Setup](Docker-Setup)
