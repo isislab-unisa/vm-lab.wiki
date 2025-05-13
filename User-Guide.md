@@ -34,11 +34,17 @@ Welcome to **VM-Lab**! This guide will help you get started with managing your v
 ### Register
 Click on the "Register" link in the sidebar. Fill in your details, solve the captcha, and submit. Your account will be reviewed by an admin or manager.
 
+![image](images/register.png)
+
 ### Login
 Use your username and password to log in.
 
+![image](images/login.png)
+
 ### Waiting list
 After registration, your account may be placed in a waiting list until approved by an admin or manager.
+
+![image](images/on_a_waiting_list.png)
 
 
 ## Dashboard overview
@@ -50,6 +56,8 @@ After being approved and logging in, you will see your dashboard. The sidebar me
 - **User Settings:** Change your account details.
 - **User Management:** (Admins/Managers only) Manage users and waiting list.
 
+![image](images/dashboard.png)
+
 
 ## Managing Virtual Machines (VMs)
 
@@ -60,16 +68,22 @@ After being approved and logging in, you will see your dashboard. The sidebar me
 3. Fill in the VM details (name, host, port, username, password/SSH key).
 4. Click "Save".
 
+![image](images/add_vm.png)
+
 ### Edit a VM
 
 1. In the VM list, click "Edit" next to the VM.
 2. Update the details as needed.
 3. Click "Edit" to save changes.
 
+![image](images/edit_vm.png)
+
 ### Delete a VM
 
 1. In the VM list, click "Delete" next to the VM.
 2. Confirm the deletion in the dialog.
+
+![image](images/delete_vm.png)
 
 ### Assign a VM
 
@@ -80,10 +94,14 @@ After being approved and logging in, you will see your dashboard. The sidebar me
 3. Select the user and fill in VM details.
 4. Click "Save".
 
+![image](images/assign.png)
+
 ### Connect to a VM
 
 1. In the VM list, click "Connect".
 2. Follow the instructions to open a terminal or file explorer session.
+
+![image](images/connection.png)
 
 ## Managing bookmarks
 
@@ -92,7 +110,11 @@ After being approved and logging in, you will see your dashboard. The sidebar me
 3. Edit or delete bookmarks using the corresponding buttons.
 4. Open the bookmark by clicking on the link.
 
+![image](images/bookmark.png)
+
 ## User settings
+
+![image](images/user_settings.png)
 
 ### Change username
 Go to "User Settings" and use the "Change Username" form.  
@@ -113,18 +135,26 @@ Use the "Change Name and Surname" form. You can change either or both fields.
 
 ## User management (Admins/Managers)
 
+![image](images/manage_users.png)
+
 ### Approve or deny New Users
 
 1. Go to "Manage Waiting List".
 2. Click "Accept" or "Deny" for each user.
 3. Assign a role when accepting.
 
+![image](images/manage_waiting_list.png)
+
 #### Edit user roles
 
 1. Go to "Manage Users".
 2. Click "View" on a user, then use the role change form.
 
+![image](images/change_role.png)
+
 ### Disable, re-enable, or delete users
 
 1. In the user details page, use the "Disable User", "Revert Disabling", or "Delete User" buttons.
 2. Disabling a user shares all their VMs; deleting removes the user and their VMs.
+
+![image](images/disable_user.png)
