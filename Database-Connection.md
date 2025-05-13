@@ -35,8 +35,8 @@ with get_db() as db:
 
 ### Generic add and delete functions
 This file provides two generic functions:
-- `add_to_db()`: Adds a `User`, `VirtualMachine`, or `Bookmark` object to the database, commits the transaction, and refreshes the object.
-- `delete_from_db()`: Removes a `User`, `VirtualMachine`, or `Bookmark` object from the database and commits the change.
+- **`add_to_db()`**: Adds a `User`, `VirtualMachine`, or `Bookmark` object to the database, commits the transaction, and refreshes the object.
+- **`delete_from_db()`**: Removes a `User`, `VirtualMachine`, or `Bookmark` object from the database and commits the change.
 
 ```python
 with get_db() as db:
@@ -44,20 +44,3 @@ with get_db() as db:
     
     delete_from_db(db, refreshed_VM)
 ```
-
-<!-- 
-### Querying the Database  
-SQLAlchemy provides a powerful querying API, but remembering all query syntax can be cumbersome.  
-To simplify common operations, each table class offers predefined helper methods such as `get_by_id()`, `find_all()`, and more.  
-
-```python
-with get_db() as db:
-    # For example, get all the virtual machines of a certain user
-    all_vms_of_user = VirtualMachine.find_by_user_name(db, "jsmith")
-
-# Display them on the page
-for vm in all_vms_of_user:
-    st.write(vm)
-```
-
--->
