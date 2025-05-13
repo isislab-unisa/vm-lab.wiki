@@ -19,7 +19,9 @@ GitHub Wikis allow for a custom sidebar and footer using `_Sidebar.md` and `_Foo
 
 ## Documentation standards
 - **Bullet lists / Numeric lists**:
-  - When a sentence is over, write a dot. Except when the sentence is just a link.
+  - When a sentence is over, write a dot, except when:
+    - The sentence is just a link.
+    - You're listing objects (with just a couple of words at max).
 - **Headers**:
   - Capitalize only the first letter of the sentence.
   - Use only `H2` and `H3` headers. If you need more, use lists or a bold sentence.
