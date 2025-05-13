@@ -1,4 +1,4 @@
-![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
 
 This project is organized into multiple sections, each responsible for a key aspect of the application's functionality.
 

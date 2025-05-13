@@ -12,9 +12,6 @@
 - [Debugging](Debugging)
 - [Common Issues](Common-Issues)
 
-### Deployment
-- [Docker Setup](Docker-Setup)
-
 ### Project Structure
 - [Overview](Project-Structure-Overview)
 - [Backend](Backend)
@@ -30,3 +27,6 @@
     - [Interactive Data Table](Interactive-Data-Table)
 - [Utilities](Utilities)
 - [Configuration & Setup](Configuration-&-Setup)
+
+### Deployment
+- [Docker Setup](Docker-Setup)
