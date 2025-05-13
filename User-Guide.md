@@ -35,7 +35,7 @@ Welcome to **VM-Lab**! This guide will help you get started with managing your v
 Click on the "Register" link in the sidebar. Fill in your details, solve the captcha, and submit. Your account will be reviewed by an admin or manager.
 
 ### Login
-Use your username and password to log in. If you forget your credentials, use the "Forgot Credentials" option.
+Use your username and password to log in.
 
 ### Waiting list
 After registration, your account may be placed in a waiting list until approved by an admin or manager.
