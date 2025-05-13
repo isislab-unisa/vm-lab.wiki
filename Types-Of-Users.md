@@ -1,9 +1,9 @@
-## Types of Users
+![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
 There are six types of users:
-- **Unregistered**: A visitor who hasn't logged in and can only log in or create a new account (_not actually tracked by the system_).
-- **New User**: Someone who has requested to create an account and is awaiting approval.
-- **Regular**: A standard user with access to a limited set of operations.
-- **Sidekick**: A power user with full access to standard operations.
-- **Manager**: A supervisor who can view other users and connect to their virtual machines (if they're shared by the user).
-- **Admin**: The highest authority, capable of performing all actions, including promoting users to Manager.
+- **Unregistered**: A visitor who hasn't logged in and can only log in or create a new account (*not actually tracked by the system*).
+- **New User**: A recently registered `User` who is placed on a waiting list and must be approved by an *Admin* or *Manager* before gaining access.
+- **Regular**: A `User` who can access and connect only to `VMs` that have been assigned to them by an *Admin* or *Manager*.
+- **Sidekick**: A `User` who can manage their own connections to `VMs` and `Bookmarks`, but can also access `VMs` assigned by an *Admin* or *Manager*.
+- **Manager**: A `User` who can manage their own connections to `VMs` and `Bookmarks`, assign `VMs` to `Users`, and manage `User` accounts.
+- **Admin**: A `User` extension of the *Manager*, that can change the role of another `User` to *Manager*.
