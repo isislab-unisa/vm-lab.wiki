@@ -4,7 +4,9 @@
 Manages database sessions and **CRUD** operations via functions. These are in the file `backend/database.py`.
 
 ## Prerequisites
-The database must be [configured](Local-Development-Setup#database-configuration) and working.
+- The database must be [configured](Local-Development-Setup#database-configuration) and working.
+
+- The `.streamlit/secrets.toml` file must be configured with all the necessary data and credentials to access the database.
 
 ## Libraries  
 This project utilizes the following tools for database management:  

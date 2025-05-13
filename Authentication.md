@@ -4,7 +4,8 @@
 Handles user registration, authentication, and role management.
 
 ## Prerequisites
-The database must be [configured](Local-Development-Setup#database-configuration) and working.
+- The database must be [configured](Local-Development-Setup#database-configuration) and working.
+- The `.streamlit/secrets.toml` file must be configured with all the necessary data and credentials to access the database and the cookie authentication details.
 
 ## Libraries
 This project uses [Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) to manage authentication, that provides an `Authenticator` object.
