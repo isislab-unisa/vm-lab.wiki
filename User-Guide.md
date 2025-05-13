@@ -5,26 +5,29 @@ Welcome to **VM-Lab**! This guide will help you get started with managing your v
 
 ## Table of Contents
 
-1. Logging In and Registration
-2. Dashboard Overview
-3. Managing Virtual Machines
-    - Add a VM
-    - Edit a VM
-    - Delete a VM
-    - Assign a VM
-    - Connect to a VM
-4. Managing Bookmarks
-5. User Settings
-    - Change Username
-    - Change Email
-    - Change Password
-    - Change Name and Surname
-6. User Management (Admins/Managers)
-    - Approve or Deny New Users
-    - Edit User Roles
-    - Disable, Re-enable, or Delete Users
-7. Troubleshooting
-8. Further Help
+- [Table of Contents](#table-of-contents)
+- [Logging-in and registration](#logging-in-and-registration)
+  - [Register](#register)
+  - [Login](#login)
+  - [Waiting list](#waiting-list)
+- [Dashboard overview](#dashboard-overview)
+- [Managing Virtual Machines (VMs)](#managing-virtual-machines-vms)
+  - [Add a VM](#add-a-vm)
+  - [Edit a VM](#edit-a-vm)
+  - [Delete a VM](#delete-a-vm)
+  - [Assign a VM](#assign-a-vm)
+  - [Connect to a VM](#connect-to-a-vm)
+- [Managing bookmarks](#managing-bookmarks)
+- [User settings](#user-settings)
+  - [Change username](#change-username)
+    - [Change email](#change-email)
+    - [Change password](#change-password)
+    - [Change name and surname](#change-name-and-surname)
+- [User management (Admins/Managers)](#user-management-adminsmanagers)
+  - [Approve or deny New Users](#approve-or-deny-new-users)
+    - [Edit user roles](#edit-user-roles)
+  - [Disable, re-enable, or delete users](#disable-re-enable-or-delete-users)
+
 
 ## Logging-in and registration
 
