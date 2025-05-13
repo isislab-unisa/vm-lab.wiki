@@ -30,11 +30,11 @@ The `pages` directory contains **individual** Streamlit scripts for each main vi
 
 ### Forms and click handlers
 The `frontend/forms` directory contains reusable form components for user actions, like: 
-- registration
-- editing user info
+- Registration
+- Editing user info
 - VM management
-- bookmarks
-- etc.
+- Bookmarks
+- Etc.
 
 While the `frontend/click_handlers` directory contains logic for handling button clicks and dialog interactions.
 

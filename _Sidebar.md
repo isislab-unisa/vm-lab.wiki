@@ -1,11 +1,11 @@
-## Table of content
+## Index
 
 ### Introduction
 - [Home](Home)
 - [Contributing to the Wiki](Contributing-To-The-Wiki)
 - [Getting Started](Getting-Started)
+- [Types of Users](Types-Of-Users)
 - [User Guide](User-Guide)
-  - [Types of Users](Types-Of-Users)
 
 ### Development
 - [Local Development Setup](Local-Development-Setup)

@@ -7,3 +7,6 @@ There are six types of users:
 - **Sidekick**: A `User` who can manage their own connections to `VMs` and `Bookmarks`, but can also access `VMs` assigned by an *Admin* or *Manager*.
 - **Manager**: A `User` who can manage their own connections to `VMs` and `Bookmarks`, assign `VMs` to `Users`, and manage `User` accounts.
 - **Admin**: A `User` extension of the *Manager*, that can change the role of another `User` to *Manager*.
+
+> [!NOTE]
+> For the permissions of these users, see the [Access Control List](Access-Control-List) page.
