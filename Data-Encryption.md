@@ -1,3 +1,5 @@
+Provides methods for password and SSH key encryption/decryption for sensitive data (see `backend.models.VirtualMachine.encrypt_password` and related methods).
+
 ## Fernet
 Fernet is used to encrypt/decrypt the _passwords and SSH keys_ of the **VMs**.
 

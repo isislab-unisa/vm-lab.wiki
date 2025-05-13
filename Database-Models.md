@@ -1,3 +1,5 @@
+Defines SQLAlchemy models for entities like `backend.models.User`, `backend.models.VirtualMachine`, and `backend.models.Bookmark`. Implements the main business logic for user, virtual machine, and bookmark management.
+
 ## Database Schema  
 Below is a diagram of the main database tables and their relationships:  
 
