@@ -11,6 +11,8 @@
 - [Project Structure](Project-Structure)
   - [Backend](Backend)
   - [Frontend](Frontend)
+  - [Utilities](Utilities)
+  - [Configuration & Setup](Configuration-&-Setup)
 - [Key Components](Key-Components)
 - [Adding New Pages](Adding-New-Pages)
 - [Extending Functionality](Extending-Functionality)

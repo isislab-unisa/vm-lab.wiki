@@ -70,7 +70,7 @@ You can use [Mermaid](https://mermaid.js.org/syntax/flowchart.html) to create gr
 
 ### Colors of nodes
 
-Use the `classDef` to define a class and input the style:
+Use the `classDef` to define a class and input the optional styles:
 - `fill`: background color
 - `stroke`: border color
 - `color`: font color

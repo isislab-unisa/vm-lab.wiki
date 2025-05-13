@@ -3,18 +3,18 @@
 ## Overview
 This project is organized into multiple sections, each responsible for a key aspect of the application's functionality.
 
-1. Backend: Core logic, data processing, and API integrations.
+1. Backend: Core logic, data processing, and database integration.
 2. Frontend: User interface and interactivity, primarily using Streamlit.
-3. Utilities: Helper functions, tools, and reusable code modules.
+3. Utilities: Helper functions and exceptions.
 4. Configuration & Setup: Environment configuration, deployment and run scripts.
 
 ```mermaid
 graph TD
-    Config[fa:fa-gears Configuration]:::config
-    User[fa:fa-user User]:::user
-    Frontend[fa:fa-desktop Frontend]:::frontend
-    Backend[fa:fa-server Backend ]:::backend
-    Utils[fa:fa-user Utilities]:::utils
+    Config[Configuration]:::config
+    User(User):::user
+    Frontend[Frontend]:::frontend
+    Backend[Backend]:::backend
+    Utils[Utilities]:::utils
 
     User -->|uses| Frontend
     Frontend -->|uses| Utils
