@@ -9,17 +9,14 @@ This project is organized into multiple sections, each responsible for a key asp
 4. Configuration & Setup: Environment configuration, deployment and run scripts.
 
 <!-- Used for icons in the mermaid graph -->
-<link
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-  rel="stylesheet"
-/>
+
 
 ```mermaid
 graph TD
     Config[fa:fa-gears Configuration]:::config
     User[fa:fa-user User]:::user
     Frontend[fa:fa-desktop Frontend]:::frontend
-    Backend[fa:fa-server Backend]:::backend
+    Backend[fa:fa-server Backend ]:::backend
     Utils[fa:fa-toolbox Utilities]:::utils
 
     User -->|uses| Frontend
