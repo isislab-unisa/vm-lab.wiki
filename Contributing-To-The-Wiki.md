@@ -51,10 +51,10 @@ Below are examples of badges for various sections, along with their correspondin
 ```
 
 ### Project Structure section
-![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=black)
 
 ```md
-![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=black)
 ```
 
 ### Deployment section
