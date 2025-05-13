@@ -1,14 +1,27 @@
-## Types of Users
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=black)
 
-There are six types of users:
-- **Unregistered**: A visitor who hasn't logged in and can only log in or create a new account (_not actually tracked by the system_).
-- **New User**: Someone who has requested to create an account and is awaiting approval.
-- **Regular**: A standard user with access to a limited set of operations.
-- **Sidekick**: A power user with full access to standard operations.
-- **Manager**: A supervisor who can view other users and connect to their virtual machines (if they're shared by the user).
-- **Admin**: The highest authority, capable of performing all actions, including promoting users to Manager.
+## Overview
+The Access Control List (ACL) and role-based permissions system used in the application.
 
-## Access Control List
+> [!NOTE]
+> For more information about the users, see the [Types of Users](Types-Of-Users) page.
+
+## Role enum class
+The file `backend/role.py` centralizes role definitions and provides helper functions for enforcing role-based permissions throughout the application:
+- Lists all possible user roles: 
+  - `ADMIN`
+  - `MANAGER `
+  - `SIDEKICK`
+  - `REGULAR`
+  - `NEW_USER`
+- Offers a conversion of a role string to a human-readable string and viceversa.
+- Offers role priority and whitelist checking.
+
+
+## ACL
+
+> [!NOTE]
+> The *Unregistered* user is not managed or saved by the application. It is simply a user that has not logged-in.
 
 ### About Virtual Machines
 
@@ -28,10 +41,10 @@ There are six types of users:
 | **New User**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
 | **Regular**         |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
 | **Sidekick**        |   ❌  |    ❌    |    ❌   |   ❌  |    ❌   |
-| **Manager**         |   🟡  |    🟡    |    🟡   |   🟡  |    🟡   |
-| **Admin**           |   🟡  |    🟡    |    🟡   |   🟡  |    🟡   |
+| **Manager**         |   🟡  |    🟡    |    ❌   |   🟡  |    🟡   |
+| **Admin**           |   🟡  |    🟡    |    ❌   |   🟡  |    🟡   |
 
-🟡: _Depends on the configuration file in the secrets_
+> 🟡: _Depends on the configuration file in the secrets_
 
 
 | _Assign VMs_     | View Assigned To | View all Assigned | Connect Assigned To | Connect all Assigned | Create and Assign to | Edit | Delete |
@@ -90,7 +103,8 @@ There are six types of users:
 
 ### About Page Access
 
-See [this file](https://github.com/isislab-unisa/vm-lab/blob/main/frontend/page_names.py) to see the actual page names.
+> [!WARNING]
+> The page names could change in the future. See [this file](https://github.com/isislab-unisa/vm-lab/blob/main/frontend/page_names.py) to see the actual page names and this [wiki page](Pages) to see how it works.
 
 | _Pages: Access_  | REGISTRATION | FORGOT_CREDENTIALS | LOGIN | WAIT | LOGOUT |
 |------------------|:------------:|:------------------:|:-----:|:----:|:------:|
@@ -120,8 +134,3 @@ See [this file](https://github.com/isislab-unisa/vm-lab/blob/main/frontend/page_
 | **Sidekick**              |      ❌     |     ❌     |       ❌      |
 | **Manager**               |      ✔️     |     ✔️     |       ✔️      |
 | **Admin**                 |      ✔️     |     ✔️     |       ✔️      |
-
-
----
-## Enum
-The roles enum in the code is stored in `backend/role.py`.

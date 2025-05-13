@@ -17,12 +17,12 @@ The `.streamlit/secrets.toml` file must have a valid Fernet cipher key that can 
 ## Two libraries
 
 ### Fernet
-Fernet is used to encrypt/decrypt the _passwords and SSH keys_ of the **VMs**.
+Fernet is used to encrypt/decrypt the _passwords and SSH keys_ of the **VMs** (in the [VM Table](Database-Models#tables)).
 
 The fernet object is created in `backend/fernet_encryption.py`.
 
 
 ### Bcrypt
-Bcrypt is used to encrypt/decrypt the _passwords_ of the **Users**.
+Bcrypt is used to encrypt/decrypt the _passwords_ of the **Users** (in the [User Table](Database-Models#tables)).
 
 The bcrypt object is imported directly in the User model (`backend/models/user.py`).
