@@ -29,3 +29,7 @@ Can be done by editing the colors in the menu on the top right of the page (for 
 ## Resize the elements in the connection page
 
 Improve usability of the connection page by making key components responsive.
+
+## Select type of connection
+
+When clicking the "Connect" button in the dashboard, make it so that the type of connection (only SSH, only SFTP, both) can be chosen in a dialog.

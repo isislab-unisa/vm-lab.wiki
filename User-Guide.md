@@ -20,9 +20,9 @@ Welcome to **VM-Lab**! This guide will help you get started with managing your v
 - [Managing bookmarks](#managing-bookmarks)
 - [User settings](#user-settings)
   - [Change username](#change-username)
-    - [Change email](#change-email)
-    - [Change password](#change-password)
-    - [Change name and surname](#change-name-and-surname)
+  - [Change email](#change-email)
+  - [Change password](#change-password)
+  - [Change name and surname](#change-name-and-surname)
 - [User management (Admins/Managers)](#user-management-adminsmanagers)
   - [Approve or deny New Users](#approve-or-deny-new-users)
     - [Edit user roles](#edit-user-roles)
@@ -32,17 +32,17 @@ Welcome to **VM-Lab**! This guide will help you get started with managing your v
 ## Logging-in and registration
 
 ### Register
-Click on the "Register" link in the sidebar. Fill in your details, solve the captcha, and submit. Your account will be reviewed by an admin or manager.
+Click on the "Register" link in the sidebar. Fill in your details and submit.
 
 ![image](images/register.png)
 
 ### Login
-Use your username and password to log in.
+Use your username and password to login.
 
 ![image](images/login.png)
 
 ### Waiting list
-After registration, your account may be placed in a waiting list until approved by an admin or manager.
+After registering, your account will be added to a waiting list. You will not be able to access the platform until an admin or manager reviews and approves your registration.
 
 ![image](images/on_a_waiting_list.png)
 
@@ -50,11 +50,11 @@ After registration, your account may be placed in a waiting list until approved 
 ## Dashboard overview
 After being approved and logging in, you will see your dashboard. The sidebar menu adapts to your role (Admin, Manager, Sidekick, Regular User) and provides access to:
 
-- **My VMs:** List and manage your owned VMs.
-- **Assigned VMs:** (If applicable) VMs assigned to you.
-- **Bookmarks:** Manage your bookmarks.
-- **User Settings:** Change your account details.
-- **User Management:** (Admins/Managers only) Manage users and waiting list.
+- **My VMs**: List and manage your owned VMs.
+- **Assigned VMs**: (If applicable) VMs assigned to you.
+- **Bookmarks**: Manage your bookmarks.
+- **User Settings**: Change your account details.
+- **User Management**: (Admins/Managers only) Manage users and waiting list.
 
 ![image](images/dashboard.png)
 
@@ -99,7 +99,8 @@ After being approved and logging in, you will see your dashboard. The sidebar me
 ### Connect to a VM
 
 1. In the VM list, click "Connect".
-2. Follow the instructions to open a terminal or file explorer session.
+2. If no authentication method has been saved, input the password.
+3. You will be moved to the page with the terminal and file explorer.
 
 ![image](images/connection.png)
 
@@ -122,15 +123,15 @@ Go to "User Settings" and use the "Change Username" form.
 > [!WARNING]
 >You will be logged out after changing your username.
 
-#### Change email
+### Change email
 Use the "Change Email" form in "User Settings".
 
-#### Change password
+### Change password
 1. Use the "Change Password" form.  
 
 2. Enter your current password and the new password twice.
 
-#### Change name and surname
+### Change name and surname
 Use the "Change Name and Surname" form. You can change either or both fields.
 
 ## User management (Admins/Managers)
