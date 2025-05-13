@@ -3,7 +3,7 @@
 Welcome to **VM-Lab**! This guide will help you get started with managing your virtual machines (VMs), users, and bookmarks through the web interface.
 
 
-# Table of Contents
+## Table of Contents
 
 1. Logging In and Registration
 2. Dashboard Overview
@@ -25,8 +25,6 @@ Welcome to **VM-Lab**! This guide will help you get started with managing your v
     - Disable, Re-enable, or Delete Users
 7. Troubleshooting
 8. Further Help
-
-# Normal Users
 
 ## Logging-in and registration
 
@@ -110,9 +108,7 @@ Use the "Change Email" form in "User Settings".
 #### Change name and surname
 Use the "Change Name and Surname" form. You can change either or both fields.
 
-# Admins/Managers
-
-## User management 
+## User management (Admins/Managers)
 
 ### Approve or deny New Users
 
