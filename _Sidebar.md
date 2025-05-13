@@ -22,7 +22,6 @@
   - [User Roles](User-Roles)
 - [Frontend](Frontend)
   - [Pages](Pages)
-  - [Adding New Pages](Adding-New-Pages)
   - [Custom Components](Custom-Components)
     - [Interactive Data Table](Interactive-Data-Table)
 - [Utilities](Utilities)

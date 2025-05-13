@@ -6,7 +6,7 @@ Defines SQLAlchemy models for the tables and the main business logic for:
 - Virtual Machines
 - Bookmark
 
-## Table Descriptions
+## Tables
 The models for the tables are in `backend/models`:
 - **Base Model**: This is the SQLAlchemy base model used by all the tables.
 - **`User`**: Stores user-related information, including login credentials and roles.
@@ -18,7 +18,7 @@ The models for the tables are in `backend/models`:
   - The `user_id` is the foreign key to the user that has created the bookmark.
 
 
-### Database Schema  
+### Schema  
 Below is a diagram of the main database tables and their relationships:  
 
 ```mermaid
