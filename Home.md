@@ -13,11 +13,13 @@ This wiki is organized into several sections, that can be seen in the sidebar on
 2. **Development**  
     Explore the technical details of the project.
 
-3. **Deployment**  
+3. **Project Structure**  
+    Understand the layout and organization of the codebase, key directories and files.
+
+4. **Deployment**  
    Step-by-step instructions for setting up and deploying VM-Lab in various environments.
 
-4. **Troubleshooting**  
-   Find solutions to common issues.
+
 
 > [!IMPORTANT]
 > Get started [here](Getting-Started.md).

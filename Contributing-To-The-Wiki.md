@@ -50,6 +50,13 @@ Below are examples of badges for various sections, along with their correspondin
 ![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 ```
 
+### Project Structure section
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+
+```md
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
+```
+
 ### Deployment section
 ![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 
@@ -57,12 +64,6 @@ Below are examples of badges for various sections, along with their correspondin
 ![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 ```
 
-### Troubleshooting section
-![Troubleshooting Badge](https://img.shields.io/badge/Troubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
-
-```md
-![Troubleshooting Badge](https://img.shields.io/badge/Troubleshooting-green?style=for-the-badge&logo=openbugbounty&logoColor=white&labelColor=black)
-```
 
 ## Graphs
 You can use [Mermaid](https://mermaid.js.org/syntax/flowchart.html) to create graphs in Markdown and render them when viewing the page.

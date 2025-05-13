@@ -1,6 +1,5 @@
 ![Development Badge](https://img.shields.io/badge/Development-blue?style=for-the-badge&logo=htmx&logoColor=white&labelColor=black)
 
-## Overview
 This project is organized into multiple sections, each responsible for a key aspect of the application's functionality.
 
 1. [Backend](Backend): Core logic, data processing, and database integration.

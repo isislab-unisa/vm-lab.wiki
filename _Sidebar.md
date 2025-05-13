@@ -8,18 +8,25 @@
 
 ### Development
 - [Local Development Setup](Local-Development-Setup)
-- [Project Structure](Project-Structure)
-  - [Backend](Backend)
-  - [Frontend](Frontend)
-  - [Utilities](Utilities)
-  - [Configuration & Setup](Configuration-&-Setup)
-- [Key Components](Key-Components)
-- [Adding New Pages](Adding-New-Pages)
-- [Extending Functionality](Extending-Functionality)
+- [Future Development](Future-Development)
 - [Debugging](Debugging)
+- [Common Issues](Common-Issues)
 
 ### Deployment
 - [Docker Setup](Docker-Setup)
 
-### Troubleshooting
-- [Common Issues](Common-Issues)
+### Project Structure
+- [Overview](Project-Structure-Overview)
+- [Backend](Backend)
+  - [Database Connection](Database-Connection)
+  - [Database Models](Database-Models)
+  - [Authentication](Authentication)
+  - [Data Encryption](Data-Encryption)
+  - [User Roles](User-Roles)
+- [Frontend](Frontend)
+  - [Pages](Pages)
+  - [Adding New Pages](Adding-New-Pages)
+  - [Custom Components](Custom-Components)
+    - [Interactive Data Table](Interactive-Data-Table)
+- [Utilities](Utilities)
+- [Configuration & Setup](Configuration-&-Setup)
