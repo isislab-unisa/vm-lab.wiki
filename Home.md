@@ -1,6 +1,6 @@
 ![Static Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
-### Welcome to the VM-Lab Documentation Wiki!
+### Welcome to the VM Lab Documentation Wiki!
 
 This wiki serves as the central hub for all documentation related to the VM-Lab project. Whether you're a new user, a developer, or a contributor, you'll find all the resources you need to get started, understand the project, and contribute.
 
