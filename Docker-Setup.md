@@ -63,3 +63,5 @@ Ensure Docker is running, and you have the correct permissions to use it (e.g., 
    - Create the database tables from the `init-db.sql` file.
    - Pull the Dockerfile from the SSH module and SFTP module repositories and build them.
    - Build the main app from the Dockerfile of VM Lab.
+
+5. The application will be served on the port `8501`.
