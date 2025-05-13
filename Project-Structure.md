@@ -28,5 +28,9 @@ graph TD
     Config -->|configures| Backend
     Config -->|configures| Frontend
 
-    
+    classDef user color:#1E90FF;
+    classDef frontend color:#BA55D3;
+    classDef backend color:#2E8B57;
+    classDef utils color:#FF8C00;
+    classDef config color:#DAA520;
 ```
