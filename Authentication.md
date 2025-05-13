@@ -1,9 +1,30 @@
-Handles user registration, authentication, and role management (see `backend/authentication/user_data_manipulation.py`).
+![Project Structure Badge](https://img.shields.io/badge/Project_Structure-darkgreen?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=black)
 
-This project uses [Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) to manage authentication. It uses an object stored in the session state that contains all the users credentials in a specific format and manages cookies. 
+## Overview
+Handles user registration, authentication, and role management.
 
-## Authenticator Creation
+## Prerequisites
+The database must be [configured](Local-Development-Setup#database-configuration) and working.
 
+## Libraries
+This project uses [Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) to manage authentication, that provides an `Authenticator` object.
+
+
+## Authenticator
+The `Authenticator` provides pre-made functionalities:
+- Manages Login and Logout.
+- Provides a Login and Logout form frontend component.
+- Manages the authentication cookies for an automatic login.
+- Manages the current logged-in user's info.
+
+It is stored in the [Streamlit Session State](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state) at run-time, so it is sent to every browser session. 
+
+It also contains all the users credentials in a specific format (using the `backend.models.user.to_credentials_dict()` function), including the one that is **currently logged in**.
+
+To properly integrate it into the system, there are
+**auxiliary functions** to create and retrieve this object.
+
+### Creation
 This is a summary of the **`get_or_create_authenticator_object()`** function in `backend/authentication/authenticator_creation.py`.
 
 ```mermaid
@@ -44,15 +65,19 @@ flowchart TD
   ReturnAuthenticator --> Stop
 ```
 
-## Authenticator Manipulation
+### Manipulation
+This mechanism updates the user's current data within the authenticator object whenever it is modified in the database (e.g., email or name change), to avoid data discrepancies during the current session. 
+
+> [!NOTE]
+> A simple refresh of the page would solve the problem (as it resets the session state), but updating in real time improves the user experience, avoiding disruptions in the flow of use.
 
 These functions are in `backend/authentication/authenticator_manipulation.py`.
 
-The `add_new_user_to_authenticator_object()` function does two jobs:
-- Adds a new user to the current session's authenticator object
-- Edits an existing user in the current session's authenticator object
+- The `add_new_user_to_authenticator_object()` function does two jobs:
+  - Adds a new user to the current session's authenticator object.
+  - Edits an existing user in the current session's authenticator object.
 
-The removal process is done in the `remove_user_in_authenticator_object()` function.
+- The removal process is done in the `remove_user_in_authenticator_object()` function.
 
 This is a summary of all three functions combined.
 
@@ -90,8 +115,9 @@ flowchart TD
   UpdateAuthenticator --> Stop
 ```
 
-## Current User Data Getter
+## Current User 
 
+### Data getters
 These functions are in `backend/authentication/current_user_data.py`.
 
 They gather data about the current user from the session state:
@@ -104,10 +130,10 @@ They gather data about the current user from the session state:
 > [!NOTE]
 > Streamlit-Authenticator puts the role in the session state with key `"roles"`.
 
-## User Data Manipulation
+### Data manipulation
 These functions are in `backend/authentication/user_data_manipulation.py`.
 
-They act as an interface between the frontend and the Streamlit-Authenticator Object manipulation functions. Each one of these validates the input following the rules set in Streamlit-Authenticator's `Validator` class (e.g. string length, security requirements, etc).
+They act as an interface between the frontend and the Authenticator manipulation functions. Each one of these validates the input following the rules set in Streamlit-Authenticator's `Validator` class (e.g. string length, security requirements, etc).
 
 These are the functions:
 - `create_new_user`: Creates a new user with `add_new_user_to_authenticator_object()`

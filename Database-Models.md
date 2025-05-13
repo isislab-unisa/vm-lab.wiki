@@ -6,6 +6,9 @@ Defines SQLAlchemy models for the tables and the main business logic for:
 - Virtual Machines
 - Bookmark
 
+## Prerequisites
+The database must be [configured](Local-Development-Setup#database-configuration) and working.
+
 ## Tables
 The models for the tables are in `backend/models`:
 - **Base Model**: This is the SQLAlchemy base model used by all the tables.
