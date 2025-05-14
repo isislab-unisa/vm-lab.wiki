@@ -9,6 +9,7 @@
 
 ### Development
 - [Local Development Setup](Local-Development-Setup)
+- [The External Modules](The-External-Modules)
 - [Future Development](Future-Development)
 - [Debugging](Debugging)
 - [Common Issues](Common-Issues)
