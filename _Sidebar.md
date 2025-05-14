@@ -1,4 +1,4 @@
-## Index
+## Index VM Lab
 
 ### Introduction
 - [Home](Home)
