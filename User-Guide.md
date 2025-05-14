@@ -1,3 +1,4 @@
+![VM Lab](https://img.shields.io/badge/VM%20Lab-%235095B7?style=for-the-badge)
 ![Introduction Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
 Welcome to **VM Lab**! This guide will help you get started with managing your virtual machines (VMs), users, and bookmarks through the web interface.
