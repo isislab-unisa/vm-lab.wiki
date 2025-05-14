@@ -1,3 +1,4 @@
+![VM Lab](https://img.shields.io/badge/VM%20Lab-%235095B7?style=for-the-badge)
 ![Deployment Badge](https://img.shields.io/badge/Deployment-yellow?style=for-the-badge&logo=docker&logoColor=white&labelColor=black)
 
 ## Overview
