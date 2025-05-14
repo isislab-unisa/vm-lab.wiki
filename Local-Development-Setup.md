@@ -7,7 +7,7 @@ A guide to setting up and using VM Lab in a **local** environment.
 > Approach recommended for the **developement environment**.
 
 ## IDE Compatibility
-VM-Lab development works with popular Python IDEs, like:
+VM Lab development works with popular Python IDEs, like:
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 

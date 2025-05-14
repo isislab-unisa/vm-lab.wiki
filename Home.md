@@ -1,14 +1,14 @@
 ![Static Badge](https://img.shields.io/badge/Introduction-red?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=black)
 
-### Welcome to the VM-Lab Documentation Wiki!
+### Welcome to the VM Lab Documentation Wiki!
 
-This wiki serves as the central hub for all documentation related to the VM-Lab project. Whether you're a new user, a developer, or a contributor, you'll find all the resources you need to get started, understand the project, and contribute.
+This wiki serves as the central hub for all documentation related to the VM Lab project. Whether you're a new user, a developer, or a contributor, you'll find all the resources you need to get started, understand the project, and contribute.
 
 ## What you'll find here
 This wiki is organized into several sections, that can be seen in the sidebar on the right:
 
 1. **Introduction**  
-    Learn the basics of VM-Lab, including its purpose and features.
+    Learn the basics of VM Lab, including its purpose and features.
 
 2. **Development**  
     Explore the technical details of the project.
@@ -17,7 +17,7 @@ This wiki is organized into several sections, that can be seen in the sidebar on
     Understand the layout and organization of the codebase, key directories and files.
 
 4. **Deployment**  
-   Step-by-step instructions for setting up and deploying VM-Lab in various environments.
+   Step-by-step instructions for setting up and deploying VM Lab in various environments.
 
 
 
