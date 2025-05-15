@@ -39,6 +39,7 @@ Also, ensure that the two modules are active before building the main app:
 
 2. Connect to PostgreSQL using either of the following methods:
    - `psql` command line tool.
+      - `psql -U <user>`
    - PyCharm's query console (after defining the PostgreSQL data source).
 
 3. Create the database by executing this query:
@@ -48,30 +49,33 @@ Also, ensure that the two modules are active before building the main app:
         WITH
         OWNER = postgres -- or another user
         ENCODING = 'UTF8'
-        LOCALE_PROVIDER = 'libc'
-        CONNECTION LIMIT = -1
+        LOCALE_PROVIDER = 'libc' -- omit this on Windows
+        CONNECTION LIMIT = -1    -- omit this on Windows
         IS_TEMPLATE = False;
     ```
 
+
+
 3. Create the tables by running the `init-db.sql` script, or pasting its content directly into your SQL console.
+   - `psql -U <user> -d "vm-lab" -f "path\to\init-db.sql"`
 
 ### Application configuration
 
 4. Create the Python Virtual Environment:
 
     ```sh
-    python -m venv venv
+    python -m venv .venv
     ```
 
 5. Activate the Python Virtual Environment.  
 
     **Linux/macOS**:
     ```sh
-    source venv/bin/activate
+    source .venv/bin/activate
     ```
     **Windows PowerShell**:
     ```powershell
-    venv\Scripts\Activate.ps1
+    .venv\Scripts\Activate.ps1
     ```
 
 6. Install the project dependencies from the `requirements.txt` file:
@@ -100,12 +104,18 @@ Also, ensure that the two modules are active before building the main app:
          password: def
          role: regular
    ```
-   
+
 > [!CAUTION]
+> Add at least an admin.
+
+> [!WARNING]
 > Do not include sensitive credentials.
 > Use simple default values and change them later via the system UI.
 
 8. Edit `template_secrets.toml` to match your local environment (e.g., database user, password, etc.).
+
+> [!NOTE]
+> For more information on how to generate the keys, see [here](Data-Encryption).
 
 9. Rename the `template_secrets.toml` file to `secrets.toml` and move it to the `.streamlit` folder.
 
@@ -115,7 +125,10 @@ Also, ensure that the two modules are active before building the main app:
 
 ## Running the application
 
-You can run the application in several ways:
+You can run the application in several ways.
+
+> [!TIP]
+> On the first run, when it promts for an email, press enter.
 
 ### Streamlit CLI
 
